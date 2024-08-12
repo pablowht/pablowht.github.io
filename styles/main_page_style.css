@@ -219,7 +219,7 @@ ul {
     line-height: 40px;
     color: var(--periwinkle-accent);
 
-    border-radius: 31px;
+    border-radius: 30px;
     background:
             linear-gradient(#ececfc, #ececfc) padding-box,
             radial-gradient(
@@ -248,9 +248,45 @@ ul {
     box-shadow: 0 0 20px #D7D7FF;
 }
 
-.skill-table {
-    position: relative;
+.skill {
+    width: 500px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
 
+.skill-data {
+    height: 75px;
+    margin-left: 20px;
+}
+
+.skill-name {
+    margin-top: 0;
+    margin-bottom: 0;
+    color: var(--dark-text);
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.skill-time {
+    position: relative;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: 600;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: var(--blue-accent);
+}
+
+.skill-titles {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.skill-table {
     display: flex;
     justify-content: center;
     align-items: center;
@@ -258,8 +294,9 @@ ul {
     flex-wrap: wrap;
     column-count: 2;
     gap: 50px 80px; /* 50px de separación entre filas y 80px de separación entre columnas */
-    max-width: 1000px; /* Define un ancho máximo para centrar el contenido */
-    margin: 0 auto; /* Centra el contenedor en la página */
+    max-width: 1200px; /* Define un ancho máximo para centrar el contenido */
+    /* Centra el contenedor en la página */
+    margin: 80px auto 0;
 }
 
 .skill-progress {
@@ -274,6 +311,7 @@ ul {
 }
 
 .skill-bar {
+    margin-top: 12px;
     width: 375px;
     height: 20px;
     background-color: white;
@@ -283,8 +321,7 @@ ul {
 }
 
 .skill-icon {
-    position: sticky;
-    width: 20px;
+    width: 75px;
 }
 
 .inline {
@@ -293,5 +330,91 @@ ul {
 
 .p95 {
     width: 356px;
+}
+
+.endpage-background-decor {
+    position: absolute;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+
+    width: 100%;
+    height: 620px;
+    left: 0;
+    top: 404px;
+
+    background: linear-gradient(180deg, rgba(175, 226, 248, 0) 0%, #AFE2F8 61.5%);
+}
+
+.portfolio-visit-button {
+    width: 248px;
+    height: 62px;
+    font-family: Lexend, sans-serif;
+    font-style: normal;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 40px;
+    color: var(--blue-accent);
+
+    border-radius: 30px;
+    background:
+            linear-gradient(#cbe8fa, #c2e6fb) padding-box,
+            radial-gradient(
+                    50% 100% at 30% 50%,
+                    var(--blue-accent),
+                    rgba(66, 171, 216, 0.3)
+            ) border-box;
+    border: 5px solid transparent;
+    transition: 0.3s;
+}
+
+.portfolio-visit-button:hover {
+    box-shadow: 15px 0 20px var(--blue-accent), -20px 0 20px #E6F8FF;
+}
+
+.instagram-endpage {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    transition: 0.3s;
+}
+
+.instagram-endpage:hover {
+    opacity: 0.7;
+}
+
+.instagram-icon {
+    width: 40px;
+    margin-right: 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.instagram-handle {
+    color: var(--periwinkle-accent);
+    font-weight: 600;
+    font-size: 20px;
+    margin: 0;
+}
+
+a:link{
+    text-decoration: none!important;
+}
+
+footer {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--blue-accent);
+    bottom: 40px;
 }
 
