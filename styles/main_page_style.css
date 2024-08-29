@@ -26,17 +26,14 @@
 body {
     margin: 0;
     font-family: Lexend, sans-serif;
+    width: 100%;
+    height: 100vh;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    transition: 0.7s;
 }
 
 .main-page {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    background: radial-gradient(
-            77.71% 109.28% at 49.27% -19.87%,
-            var(--periwinkle-dark) 0%,
-            var(--periwinkle-light) 85.43%
-    );
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
@@ -44,14 +41,20 @@ body {
     align-items: center;
 }
 
-.secondary-pages {
-    position: relative;
-    width: 100%;
-    height: 100vh;
-    background: radial-gradient(
+body.main-page-color {
+    background-image: radial-gradient(
+            77.71% 109.28% at 49.27% -19.87%,
+            var(--periwinkle-dark) 0%,
+            var(--periwinkle-light) 85.43%
+    );
+}
+
+body.secondary-pages-color {
+    background-image: radial-gradient(
             72.44% 35.4% at 50% -18.6%,
             var(--periwinkle-dark) 0%,
-            var(--periwinkle-light) 100%);
+            var(--periwinkle-light) 100%
+    );
 }
 
 h1.art-name, h2.real-name, p.persona-abilities {
@@ -79,14 +82,22 @@ p.persona-abilities {
     margin: 0;
 }
 
+
+
 header {
-    position: relative;
     display: flex;
+    opacity: 0;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 250px;
     flex-direction: column;
     flex-wrap: nowrap;
     justify-content: center;
     align-items: center;
-    top: 35px;
+
+    z-index: 1000;
+    transition: opacity 0.7s ease-in-out;
 }
 
 .willow-icon.header {
@@ -99,6 +110,11 @@ h1.name-header {
     font-size: 24px;
     line-height: 0;
     color: var(--periwinkle-accent);
+}
+
+.page-content {
+    position: relative;
+    top: 165px;
 }
 
 div.page-head {
@@ -139,7 +155,7 @@ h1.page-title {
 
 .nav-bar {
     position: fixed;
-    z-index: 500;
+    z-index: 2000;
     right: 40px;
     top: 10px;
     line-height: 50px;
@@ -163,14 +179,21 @@ ul {
 .container {
     width: 100%;
     height: 100vh;
-    overflow-y: scroll;
     scroll-snap-type: y mandatory;
+    overflow-y: auto;
+}
+
+section {
+    scroll-snap-align: start;
+
 }
 
 .slides {
+    position: relative;
     width: 100%;
     height: 100vh;
-    scroll-snap-align: start;
+    background-color: transparent;
+    transition: 0.7s ease-in-out;
 }
 
 .personal-info {

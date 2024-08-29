@@ -7,10 +7,6 @@
         <meta name="viewport" content="width=device-width, intial-scale=1.0">
         <title>Pablo Whitewood</title>
 
-        <script>
-            document.documentElement.classList.remove('no-js');
-            document.documentElement.classList.add('js');
-        </script>
 
         <!-- styles
         ================================================== -->
@@ -22,7 +18,7 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
     </head>
-    <body>
+    <body class="main-page-color">
         <nav class="nav-bar">
             <ul>
                 <li><a href=""><img class="resume-icon main" src="assets/icons/resume.png" alt="Icon of a resume document" loading="lazy"></a></li>
@@ -30,6 +26,12 @@
                 <li><a href=""><img class="contact-icon main" src="assets/icons/contact.png" alt="Icon of a flip-phone" loading="lazy"></a></li>
             </ul>
         </nav>
+        <header>
+            <a href="./index.html">
+                <img class="willow-icon header" src="assets/icons/willow.png" alt="willow icon header" loading="lazy">
+            </a>
+            <h1 class="name-header">Pablo Whitewood</h1>
+        </header>
 
         <div class="container">
             <section class="main-page slides">
@@ -48,118 +50,110 @@
                 </div>
             </section>
             <section class="who-i-am secondary-pages slides">
-                <header>
-                    <a href="./index.html">
-                        <img class="willow-icon header" src="assets/icons/willow.png" alt="willow icon header" loading="lazy">
-                    </a>
-                    <h1 class="name-header">Pablo Whitewood</h1>
-                </header>
-                <div class="page-head">
-                    <div class="title-decor-line left"></div>
-                    <h1 class="page-title">WHO I AM</h1>
-                    <div class="title-decor-line right"></div>
-                </div>
-                <div class="personal-info">
-                    <img class="profile-pic" src="./assets/personal/profile-pic.png" alt="profile picture of Pablo" loading="lazy">
-                    <p>Last year student in <i class="blue-text-p">Video Games Design and Development</i>
-                        <br>
-                        With atention to <i class="blue-text-p">details</i>, <i class="blue-text-p">communication</i> and <i class="blue-text-p">teamwork</i>
-                        <br>
-                        I love <i class="blue-text-p">creating</i> and <i class="blue-text-p">learning</i>, focusing <i class="blue-text-p">pro-activeness</i>
-                        <br>
-                        Pablo <i class="blue-text-p">García</i> in my normal life, <i class="blue-text-p">Whitewood</i> when I create</p>
-                </div>
-                <div class="contact-buttons">
-                    <button class="resume-button">MY RESUME</button>
-                    <div class="social-icons">
-                        <a href=""><img class="social-icon" src="/assets/icons/email.png" alt="Email Icon" loading="lazy"></a>
-                        <a href="https://www.instagram.com/p.whitewood/" target="_blank"><img class="social-icon" src="/assets/icons/instagram.png" alt="Instagram Icon" loading="lazy"></a>
-                        <a href=""><img class="social-icon" src="/assets/icons/linkedin.png" alt="Linkedin Icon" loading="lazy"></a>
+                <div class="page-content">
+                    <div class="page-head">
+                        <div class="title-decor-line left"></div>
+                        <h1 class="page-title">WHO I AM</h1>
+                        <div class="title-decor-line right"></div>
+                    </div>
+                    <div class="personal-info">
+                        <img class="profile-pic" src="./assets/personal/profile-pic.png" alt="profile picture of Pablo" loading="lazy">
+                        <p>Last year student in <i class="blue-text-p">Video Games Design and Development</i>
+                            <br>
+                            With atention to <i class="blue-text-p">details</i>, <i class="blue-text-p">communication</i> and <i class="blue-text-p">teamwork</i>
+                            <br>
+                            I love <i class="blue-text-p">creating</i> and <i class="blue-text-p">learning</i>, focusing <i class="blue-text-p">pro-activeness</i>
+                            <br>
+                            Pablo <i class="blue-text-p">García</i> in my normal life, <i class="blue-text-p">Whitewood</i> when I create</p>
+                    </div>
+                    <div class="contact-buttons">
+                        <button class="resume-button">MY RESUME</button>
+                        <div class="social-icons">
+                            <a href=""><img class="social-icon" src="/assets/icons/email.png" alt="Email Icon" loading="lazy"></a>
+                            <a href="https://www.instagram.com/p.whitewood/" target="_blank"><img class="social-icon" src="/assets/icons/instagram.png" alt="Instagram Icon" loading="lazy"></a>
+                            <a href=""><img class="social-icon" src="/assets/icons/linkedin.png" alt="Linkedin Icon" loading="lazy"></a>
+                        </div>
                     </div>
                 </div>
             </section>
             <section class="skills secondary-pages slides">
-                <header>
-                    <a href="./index.html">
-                        <img class="willow-icon header" src="assets/icons/willow.png" alt="willow icon header" loading="lazy">
-                    </a>
-                    <h1 class="name-header">Pablo Whitewood</h1>
-                </header>
-                <div class="page-head">
-                    <div class="title-decor-line left"></div>
-                    <h1 class="page-title">SKILL SET</h1>
-                    <div class="title-decor-line right"></div>
-                </div>
-                <div class="skill-table">
-                    <div class="skill">
-                        <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
-                        <div class="skill-data">
-                            <div class="skill-titles">
-                                <h2 class="skill-name inline">Photoshop</h2>
-                                <p class="skill-time inline">6 years</p>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress p95 inline"></div>
+                <div class="page-content">
+                    <div class="page-head">
+                        <div class="title-decor-line left"></div>
+                        <h1 class="page-title">SKILL SET</h1>
+                        <div class="title-decor-line right"></div>
+                    </div>
+                    <div class="skill-table">
+                        <div class="skill">
+                            <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
+                            <div class="skill-data">
+                                <div class="skill-titles">
+                                    <h2 class="skill-name inline">Photoshop</h2>
+                                    <p class="skill-time inline">6 years</p>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress p95 inline"></div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="skill">
-                        <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
-                        <div class="skill-data">
-                            <div class="skill-titles">
-                                <h2 class="skill-name inline">Photoshop</h2>
-                                <p class="skill-time inline">6 years</p>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress p95 inline"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
-                        <div class="skill-data">
-                            <div class="skill-titles">
-                                <h2 class="skill-name inline">Photoshop</h2>
-                                <p class="skill-time inline">6 years</p>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress p95 inline"></div>
+                        <div class="skill">
+                            <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
+                            <div class="skill-data">
+                                <div class="skill-titles">
+                                    <h2 class="skill-name inline">Photoshop</h2>
+                                    <p class="skill-time inline">6 years</p>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress p95 inline"></div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="skill">
-                        <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
-                        <div class="skill-data">
-                            <div class="skill-titles">
-                                <h2 class="skill-name inline">Photoshop</h2>
-                                <p class="skill-time inline">6 years</p>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress p95 inline"></div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="skill">
-                        <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
-                        <div class="skill-data">
-                            <div class="skill-titles">
-                                <h2 class="skill-name inline">Photoshop</h2>
-                                <p class="skill-time inline">6 years</p>
-                            </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress p95 inline"></div>
+                        <div class="skill">
+                            <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
+                            <div class="skill-data">
+                                <div class="skill-titles">
+                                    <h2 class="skill-name inline">Photoshop</h2>
+                                    <p class="skill-time inline">6 years</p>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress p95 inline"></div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                    <div class="skill">
-                        <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
-                        <div class="skill-data">
-                            <div class="skill-titles">
-                                <h2 class="skill-name inline">Photoshop</h2>
-                                <p class="skill-time inline">6 years</p>
+                        <div class="skill">
+                            <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
+                            <div class="skill-data">
+                                <div class="skill-titles">
+                                    <h2 class="skill-name inline">Photoshop</h2>
+                                    <p class="skill-time inline">6 years</p>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress p95 inline"></div>
+                                </div>
                             </div>
-                            <div class="skill-bar">
-                                <div class="skill-progress p95 inline"></div>
+                        </div>
+                        <div class="skill">
+                            <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
+                            <div class="skill-data">
+                                <div class="skill-titles">
+                                    <h2 class="skill-name inline">Photoshop</h2>
+                                    <p class="skill-time inline">6 years</p>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress p95 inline"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <img class="skill-icon" src="./assets/icons/photoshop.png" alt="" loading="lazy">
+                            <div class="skill-data">
+                                <div class="skill-titles">
+                                    <h2 class="skill-name inline">Photoshop</h2>
+                                    <p class="skill-time inline">6 years</p>
+                                </div>
+                                <div class="skill-bar">
+                                    <div class="skill-progress p95 inline"></div>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -186,3 +180,72 @@
         <!--        </div>-->
     </body>
 </html>
+
+<script>
+
+    document.addEventListener('DOMContentLoaded', function() {
+        const header = document.querySelector('header');
+        const sections = document.querySelectorAll('section');
+
+        const observerOptions = {
+            threshold: 0.5, // Cambia cuando el 50% de la sección es visible
+            rootMargin: "0px 0px -50% 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    // Cambia el color de fondo del body al color de fondo de la sección visible
+                    //document.body.style.backgroundColor = window.getComputedStyle(entry.target).backgroundColor;
+
+                    // Mostrar u ocultar el header dependiendo de la sección
+                    if (entry.target.classList.contains('main-page')) {
+                        header.style.opacity = '0';
+                        header.style.pointerEvents = 'none';
+                        document.body.classList.add("main-page-color")
+                        document.body.classList.remove("secondary-pages-color")
+                    } else {
+                        header.style.opacity = '1';
+                        header.style.pointerEvents = 'auto';
+                        document.body.classList.remove("main-page-color")
+                        document.body.classList.add("secondary-pages-color")
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Observa cada sección
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    });
+/*
+    window.addEventListener('scroll', function() {
+        const header = document.querySelector('header');
+        const sections = document.querySelectorAll('section');
+        const scrollPosition = window.scrollY;
+
+        sections.forEach(section => {
+            const sectionTop = section.offsetTop;
+            const sectionHeight = section.offsetHeight;
+
+            if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                // Cambia el color de fondo del body al color de fondo de la sección activa
+                //document.body.style.backgroundColor = window.getComputedStyle(section).backgroundColor;
+
+                // Mostrar u ocultar el header
+                if (section.classList.contains('main-page')) {
+                    header.style.display = 'none';
+                    document.body.classList.add("main-page-color")
+                    document.body.classList.remove("secondary-pages-color")
+                } else {
+                    header.style.display = 'flex';
+                    document.body.classList.remove("main-page-color")
+                    document.body.classList.add("secondary-pages-color")
+                }
+            }
+        });
+    });
+*/
+
+</script>

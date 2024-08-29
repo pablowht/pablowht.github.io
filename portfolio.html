@@ -177,7 +177,6 @@
             <div class="container c-books">
                 <div class="projects">
                     <div class="project">
-                        <img src="./assets/icons/left-arrow.svg" alt="flecha izquierda slider de fotos" class="project-arrow left" loading="lazy">
                         <div class="project-info">
                             <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
                             <div class="project-info-text">
@@ -197,13 +196,102 @@
                                 </p>
                             </div>
                         </div>
-                        <img src="./assets/icons/left-arrow.svg" alt="flecha izquierda slider de fotos" class="project-arrow right" loading="lazy">
                     </div>
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/books/Logo%20Titulo.png" alt="Logo La Sangre de los Dioses" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        El día que mató a su madre,
+                                        Kira cerró la puerta de casa de London, se puso los cascos
+                                        y empezó el camino de vuelta a casa.
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    Nadie muere por amor
+                                </span>
+                                </p>
+                            </div>
+                        </div>
 
+                    </div>
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/books/Logo%20Titulo.png" alt="Logo La Sangre de los Dioses" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        El día que mató a su madre,
+                                        Kira cerró la puerta de casa de London, se puso los cascos
+                                        y empezó el camino de vuelta a casa.
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    Nadie muere por amor
+                                </span>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/books/Logo%20Titulo.png" alt="Logo La Sangre de los Dioses" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        El día que mató a su madre,
+                                        Kira cerró la puerta de casa de London, se puso los cascos
+                                        y empezó el camino de vuelta a casa.
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    Nadie muere por amor
+                                </span>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/books/Logo%20Titulo.png" alt="Logo La Sangre de los Dioses" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        El día que mató a su madre,
+                                        Kira cerró la puerta de casa de London, se puso los cascos
+                                        y empezó el camino de vuelta a casa.
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    Nadie muere por amor
+                                </span>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="proj-controls">
+                    <img src="./assets/icons/left-arrow.svg" alt="flecha izquierda slider de fotos" class="project-arrow prev-proj" loading="lazy">
+                    <img src="./assets/icons/left-arrow.svg" alt="flecha derecha slider de fotos" class="project-arrow next-proj" loading="lazy">
                 </div>
             </div>
         </section>
-
     </body>
 </html>
 
@@ -278,6 +366,31 @@
 
         })
     })
+
+    //Projects Caroussel
+    const p_prev = document.querySelector(".prev-proj")
+    const p_next = document.querySelector(".next-proj")
+    const projects = document.querySelector(".projects")
+    const project = document.getElementsByClassName("project")
+
+    let n_projects = project.length
+    let project_index = 0;
+
+    function setProjectIndex() {
+        projects.style.transform = "translate("+ project_index*(- 100/n_projects) +"%)"
+    }
+
+    p_next.addEventListener("click", function () {
+        project_index = (project_index < n_projects-1) ? project_index + 1 : 0;
+        setProjectIndex()
+    })
+
+    p_prev.addEventListener("click", function () {
+        project_index = (project_index > 0) ? project_index - 1 : n_projects-1;
+        setProjectIndex()
+    })
+
+
 
     //Slider Caroussel
 
