@@ -2,7 +2,7 @@
     --periwinkle-light: #F0F0FF;
     --periwinkle-dark: #BBBBFF;
     --periwinkle-accent: #5050D7;
-    --blue-accent: #42ABD8;
+    --blue-accent: #2596C7;
     --dark-text: #08081E;
 }
 
@@ -31,6 +31,10 @@ body {
     overflow-y: scroll;
     scroll-snap-type: y mandatory;
     transition: 0.7s;
+}
+
+button{
+    cursor: pointer;
 }
 
 .main-page {
@@ -70,8 +74,7 @@ h1.art-name {
 }
 h2.real-name {
     font-size: 48px;
-    color: var(--blue-accent);
-    opacity: 0.7;
+    color: var(--periwinkle-accent);
 }
 p.persona-abilities {
     font-size: 32px;
@@ -124,6 +127,13 @@ div.page-head {
     flex-wrap: nowrap;
     justify-content: center;
     align-items: center;
+}
+
+.who-buttons{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    gap: 50px;
 }
 
 .title-decor-line {
@@ -186,7 +196,6 @@ ul {
 
 section {
     scroll-snap-align: start;
-
 }
 
 .slides {
