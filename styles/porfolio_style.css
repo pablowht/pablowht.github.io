@@ -192,24 +192,28 @@ ul {
 .art-title {
     font-style: normal;
     font-weight: 600;
-    font-size: 20px;
+    font-size: 25px;
     color: var(--blue-dark);
-    margin-top: 15px;
+    margin-top: 30px;
+    margin-bottom: 15px;
 }
 
 .art-title.first-title {
     margin-top: 0;
 }
 
+.art-description {
+    margin-left: 30px;
+    margin-right: 150px;
+    margin-top: 0;
+    font-size: 20px;
+    color: var(--dark-text);
+}
+
 .art-carousel {
-    height: 300px;
+    height: 100%;
     margin-left: 80px;
     margin-right: 130px;
-    -webkit-mask-image: linear-gradient(
-            -90deg,
-            transparent 0%,
-            rgba(0,0,0,1) 10%
-    );
     mask-image: linear-gradient(
             -90deg,
             transparent 0%,

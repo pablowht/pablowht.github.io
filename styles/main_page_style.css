@@ -245,6 +245,9 @@ section {
 .resume-button {
     width: 248px;
     height: 62px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
     font-family: Lexend, sans-serif;
     font-style: normal;
     font-weight: 600;
