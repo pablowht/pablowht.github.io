@@ -302,7 +302,7 @@ section {
     margin-bottom: 0;
     color: var(--dark-text);
     font-weight: 600;
-    font-size: 30px;
+    font-size: 20px;
 }
 
 .skill-time {
@@ -366,6 +366,30 @@ section {
 
 .p95 {
     width: 356px;
+}
+
+.p90 {
+    width: 338px;
+}
+
+.p85 {
+    width: 319px;
+}
+
+.p80 {
+    width: 300px;
+}
+
+.p75 {
+    width: 282px;
+}
+
+.p70 {
+    width: 263px;
+}
+
+.p65 {
+    width: 244px;
 }
 
 .endpage-background-decor {
