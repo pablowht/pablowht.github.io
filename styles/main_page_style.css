@@ -329,10 +329,9 @@ section {
     flex-direction: row;
     flex-wrap: wrap;
     column-count: 2;
-    gap: 50px 80px; /* 50px de separación entre filas y 80px de separación entre columnas */
-    max-width: 1200px; /* Define un ancho máximo para centrar el contenido */
-    /* Centra el contenedor en la página */
-    margin: 80px auto 0;
+    gap: 50px 80px;
+    max-width: 1200px;
+    margin: 40px auto 0;
 }
 
 .skill-progress {

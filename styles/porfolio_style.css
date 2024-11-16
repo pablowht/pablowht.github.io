@@ -246,10 +246,10 @@ ul {
 
 .slider-control {
     position: absolute;
-    height: 40px;
+    height: 50px;
     z-index: 2;
     cursor: pointer;
-    top: 48%;
+    top: 60%;
     filter: invert(77%) sepia(99%) saturate(0%) hue-rotate(320deg) brightness(118%) contrast(100%);
     transition: 0.3s;
 }
@@ -260,11 +260,15 @@ ul {
 
 .slider-control.next {
     transform: scaleX(-1);
-    right: 180px;
+    right: 200px;
 }
 
 .slider-control.prev {
-    left: 100px;
+    left: 120px;
+}
+
+.slider-control.hide{
+    display: none;
 }
 
 
@@ -385,6 +389,7 @@ ul {
     position: relative;
     display: flex;
     width: 100%;
+    height: 100%;
     margin-left: 15px;
 }
 
@@ -395,7 +400,7 @@ ul {
 }
 
 .game.active {
-    height: 550px;
+    height: 700px;
     background: radial-gradient(
             150% 150% at 50% 50%,
             rgba(188, 188, 251, 0.26) 23.21%,
@@ -447,11 +452,10 @@ ul {
 }
 
 .button-space {
-    margin-right: 25px;
-    margin-top: 50px;
+    margin-bottom: 0;
     display: flex;
-    align-items: flex-end;
-    justify-content: flex-end;
+    align-items: center;
+    justify-content: center;
 }
 
 .itchio-button {
@@ -495,7 +499,7 @@ ul {
     width: 250px;
 }
 
-.game-title.active {
+.game-title.active, strong {
     color: var(--periwinkle-accent);
 }
 
@@ -514,6 +518,10 @@ ul {
     overflow: visible;
     font-weight: 400;
     text-overflow: unset;
+}
+
+.space-between-p{
+    line-height: 7px;
 }
 
 .game-title {
@@ -564,6 +572,7 @@ ul {
     background: rgba(80, 80, 215, 0.17);
     border-radius: 25px;
     margin-top: 15px;
+    margin-bottom: 15px;
     flex-direction: row;
     gap: 10px;
 }
@@ -574,7 +583,7 @@ ul {
     transition: 0.3s;
 }
 .game-img:hover {
-    opacity: 0.7;
+    scale: 2.0;
 }
 
 .container.c-books {
