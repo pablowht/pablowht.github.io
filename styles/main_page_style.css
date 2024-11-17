@@ -406,6 +406,38 @@ section {
     background: linear-gradient(180deg, rgba(175, 226, 248, 0) 0%, #AFE2F8 61.5%);
 }
 
+.porfolio-images{
+    max-width: 400px;
+    border-radius: 20px;
+    position: absolute;
+    transition: ease-in-out 0.75s;
+}
+
+.porfolio-images:hover{
+    scale: 1.25;
+}
+
+.oliver {
+    top: 200px;
+    right: 135px;
+}
+
+.cuadro {
+    bottom: 500px;
+    left: 200px;
+}
+
+.vida {
+    left: 500px;
+    bottom: 200px;
+}
+
+.tablet {
+    max-height: 300px;
+    right: 400px;
+    bottom: 500px;
+}
+
 .portfolio-visit-button {
     width: 248px;
     height: 62px;
@@ -477,3 +509,94 @@ footer {
     bottom: 40px;
 }
 
+.contact-icon, .portfolio-icon, .resume-icon {
+    cursor: pointer;
+    transition: ease-in 0.3s;
+}
+
+.contact-icon:hover, .portfolio-icon:hover, .resume-icon:hover {
+    scale: 1.2;
+}
+
+/* The Modal */
+.contact-modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 6000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 90, 129, 0.38); /* Black w/ opacity */
+    transition: ease-in-out 1s;
+}
+
+/* Modal Content/Box */
+.contact-modal-content {
+    background-color: #AFE2F8;
+    border-radius: 30px;
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    width: 50%; /* Could be more or less, depending on screen size */
+    animation-name: animatetop;
+    animation-duration: 0.75s;
+    text-align: center;
+}
+
+@keyframes animatetop {
+    from {top: -300px; opacity: 0; scale: 0.5}
+    to {top: 0; opacity: 1; scale: 1}
+}
+
+/* The Close Button */
+.close {
+    color: var(--blue-accent);
+    padding-right: 20px;
+    float: right;
+    font-size: 40px;
+    font-weight: bold;
+    transition: ease-in-out 0.5s;
+}
+
+.close:hover,
+.close:focus {
+    color: var(--periwinkle-accent);
+    scale: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-text {
+    line-height: 50px;
+    font-size: 20px;
+    color: var(--dark-text);
+}
+
+.modal-info{
+    line-height: 35px;
+    font-size: 20px;
+    color: var(--blue-accent);
+    margin-bottom: 35px;
+}
+
+a:link, .link-blue{
+    color: var(--blue-accent);
+}
+
+.contact-modal-icons {
+    margin-right: 5px;
+    max-width: 25px;
+    color: var(--blue-accent);
+}
+
+.contact-text-info {
+    background-color: white;
+    border-radius: 20px;
+    padding: 13px 20px;
+    transition: ease-in 0.3s;
+}
+
+.contact-text-info:hover, .contact-text-info:focus{
+    box-shadow: 15px 0 20px var(--blue-accent), -20px 0 20px #E6F8FF;
+}

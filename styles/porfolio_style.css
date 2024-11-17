@@ -3,6 +3,8 @@
     --blue-light: #E6F8FF;
     --dark-text: #08081E;
     --periwinkle-accent: #5050D7;
+    --periwinkle-dark: #BBBBFF;
+    --blue-accent: #2596C7;
 }
 
 * {
@@ -269,86 +271,6 @@ ul {
 
 .slider-control.hide{
     display: none;
-}
-
-
-.modal {
-    display: none;
-    /* Hidden by default */
-    position: fixed;
-    /* Stay in place */
-    z-index: 500;
-    /* Sit on top */
-    padding-top: 100px;
-    /* Location of the box */
-    left: 0;
-    top: 0;
-    width: 100%;
-    /* Full width */
-    height: 100%;
-    /* Full height */
-    overflow: auto;
-    /* Enable scroll if needed */
-    background-color: rgb(0, 0, 0);
-    /* Fallback color */
-    background-color: rgba(0, 0, 0, 0.9);
-    /* Black w/ opacity */
-}
-
-.modal-content {
-    margin: auto;
-    display: block;
-    width: 80%;
-    max-width: 700px;
-}
-
-#caption {
-    margin: auto;
-    display: block;
-    width: 80%;
-    max-width: 700px;
-    text-align: center;
-    color: #ccc;
-    padding: 10px 0;
-    height: 150px;
-}
-
-.modal-content,
-#caption {
-    animation-name: zoom;
-    animation-duration: 0.6s;
-}
-
-@keyframes zoom {
-    from {
-        transform: scale(0)
-    }
-    to {
-        transform: scale(1)
-    }
-}
-
-.close {
-    position: absolute;
-    top: 15px;
-    right: 35px;
-    color: #f1f1f1;
-    font-size: 40px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.close:hover,
-.close:focus {
-    color: #bbb;
-    text-decoration: none;
-    cursor: pointer;
-}
-
-@media only screen and (max-width: 700px) {
-    .modal-content {
-        width: 100%;
-    }
 }
 
 .containers {
@@ -731,3 +653,113 @@ ul {
     right: 80px;
 }
 
+
+
+.contact-icon, .willow-icon, .resume-icon {
+    cursor: pointer;
+    transition: ease-in 0.3s;
+}
+
+.contact-icon:hover, .willow-icon:hover, .resume-icon:hover {
+    scale: 1.2;
+}
+
+/* The Modal */
+.contact-modal, .modal-images {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 6000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(0, 90, 129, 0.38); /* Black w/ opacity */
+    transition: ease-in-out 1s;
+}
+
+#img01 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 10% auto;
+    border-radius: 20px;
+    text-align: center;
+    max-height: 65vh;
+    animation-name: animatetop;
+    animation-duration: 0.75s;
+}
+
+/* Modal Content/Box */
+.contact-modal-content {
+    background-color: #AFE2F8;
+    border-radius: 30px;
+    margin: 15% auto; /* 15% from the top and centered */
+    padding: 20px;
+    width: 50%; /* Could be more or less, depending on screen size */
+    animation-name: animatetop;
+    animation-duration: 0.75s;
+    text-align: center;
+}
+
+@keyframes animatetop {
+    from {top: -300px; opacity: 0; scale: 0.5}
+    to {top: 0; opacity: 1; scale: 1}
+}
+
+/* The Close Button */
+.close {
+    color: var(--blue-accent);
+    padding-right: 20px;
+    float: right;
+    font-size: 40px;
+    font-weight: bold;
+    transition: ease-in-out 0.5s;
+}
+
+
+.close:hover,
+.close:focus {
+    color: var(--periwinkle-accent);
+    scale: 1.2;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.modal-text {
+    line-height: 50px;
+    font-size: 20px;
+    color: var(--dark-text);
+}
+
+.modal-info{
+    line-height: 35px;
+    font-size: 20px;
+    color: var(--blue-accent);
+    margin-bottom: 35px;
+}
+
+a:link, .link-blue{
+    color: var(--blue-accent);
+}
+
+.contact-modal-icons {
+    margin-right: 5px;
+    max-width: 25px;
+    color: var(--blue-accent);
+}
+
+.contact-text-info {
+    background-color: white;
+    border-radius: 20px;
+    padding: 13px 20px;
+    transition: ease-in 0.3s;
+}
+
+.contact-text-info:hover, .contact-text-info:focus{
+    box-shadow: 15px 0 20px var(--blue-accent), -20px 0 20px #E6F8FF;
+}
+
+a:link{
+    text-decoration: none!important;
+}

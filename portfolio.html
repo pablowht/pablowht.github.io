@@ -28,11 +28,43 @@
     <body>
         <nav class="nav-bar">
             <ul>
-                <li><a href=""><img class="resume-icon main" src="assets/icons/resume.png" alt="Icon of a resume document" loading="lazy"></a></li>
+                <li><a href="./cv/CV.pdf"><img class="resume-icon main" src="assets/icons/resume.png" alt="Icon of a resume document" loading="lazy"></a></li>
                 <li><a href="./index.html"><img class="willow-icon main" src="assets/icons/willow.png" alt="Icon of a willow" loading="lazy"></a></li>
-                <li><a href=""><img class="contact-icon main" src="assets/icons/contact.png" alt="Icon of a flip-phone" loading="lazy"></a></li>
+                <li><a><img class="contact-icon main" src="assets/icons/contact.png" alt="Icon of a flip-phone" id="contact-button" loading="lazy"></a></li>
             </ul>
         </nav>
+        <!-- Contact Modal -->
+        <div id="contact-modal" class="contact-modal">
+            <div class="contact-modal-content">
+                <span class="close">&times;</span>
+                <p class="modal-text">
+                    If you want to ask <strong>any question</strong> or need <strong>further information</strong>, don't hesitate to <strong>reach out</strong>!
+                    <br>
+                    <strong>Email me, write me on my socials, and I would be happy to help!</strong>
+                    <br>
+                </p>
+                <p class="modal-info">
+                    <span class="contact-text-info">
+                        <a href="mailto:pablo00305@gmail.com">
+                            <svg class="contact-modal-icons" aria-hidden="true" focusable="false" data-prefix="far" data-icon="paper-plane" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M16.1 260.2c-22.6 12.9-20.5 47.3 3.6 57.3L160 376V479.3c0 18.1 14.6 32.7 32.7 32.7c9.7 0 18.9-4.3 25.1-11.8l62-74.3 123.9 51.6c18.9 7.9 40.8-4.5 43.9-24.7l64-416c1.9-12.1-3.4-24.3-13.5-31.2s-23.3-7.5-34-1.4l-448 256zm52.1 25.5L409.7 90.6 190.1 336l1.2 1L68.2 285.7zM403.3 425.4L236.7 355.9 450.8 116.6 403.3 425.4z"></path></svg>
+                            pablo00305@gmail.com
+                        </a>
+                        </span>
+                    <br><br>
+                    <span class="contact-text-info">
+                        <svg class="contact-modal-icons" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#2596c7" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
+                        +34 644 615 008</span>
+                    <br><br>
+                    <span class="contact-text-info"><a class="link-blue" href="https://www.instagram.com/p.whitewood/">@p.whitewood</a></span>
+                </p>
+            </div>
+        </div>
+        <!-- Images Modal -->
+        <div id="modal-images" class="modal-images">
+            <img class="modal-content-image" id="img01" alt="Imagen Modal" src="">
+            <div id="caption"></div>
+        </div>
+
         <header>
             <div class="header-content">
                 <a href="./portfolio.html">
@@ -52,11 +84,6 @@
         </section>
         <section class="containers">
             <div class="container c-art">
-                <div id="myModal" class="modal">
-                    <span class="close">&times;</span>
-                    <img class="modal-content" id="img01" alt="Imagen Modal" src="">
-                    <div id="caption"></div>
-                </div>
                 <div class="carousel">
                     <img src="./assets/icons/left-arrow.svg" alt="flecha izquierda slider de fotos" class="slider-control prev">
                     <div class="art-carousel">
@@ -354,42 +381,19 @@
                     </div>
                     <div class="project">
                         <div class="project-info">
-                            <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
+                            <img src="./assets/books/Libro%20Mockup%20-%20NMPA.png" alt="Libro Nadie muere por amor de Pablo Whitewood" class="project-photo" loading="lazy">
                             <div class="project-info-text">
-                                <img src="./assets/books/Logo%20Titulo.png" alt="Logo La Sangre de los Dioses" class="project-logo">
+                                <img src="./assets/books/Logo%20Titulo%20-nmpa.png" alt="Logo Nadie muere por amor" class="project-logo">
                                 <p class="project-text">
                                     <span class="quote">
                                         <span class="quote-marks">“</span><br>
-                                        El día que mató a su madre,
-                                        Kira cerró la puerta de casa de London, se puso los cascos
-                                        y empezó el camino de vuelta a casa.
+                                        Oliver no volvió la semana siguiente.<br>
+                                        De hecho, intentó no acercarse a la iglesia y mantener una distancia de seguridad.
                                         <br><span class="quote-marks">”</span>
                                     </span>
                                     <br>
                                     <span class="second-quote">
-                                    Nadie muere por amor
-                                </span>
-                                </p>
-                            </div>
-                        </div>
-
-                    </div>
-                    <div class="project">
-                        <div class="project-info">
-                            <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
-                            <div class="project-info-text">
-                                <img src="./assets/books/Logo%20Titulo.png" alt="Logo La Sangre de los Dioses" class="project-logo">
-                                <p class="project-text">
-                                    <span class="quote">
-                                        <span class="quote-marks">“</span><br>
-                                        El día que mató a su madre,
-                                        Kira cerró la puerta de casa de London, se puso los cascos
-                                        y empezó el camino de vuelta a casa.
-                                        <br><span class="quote-marks">”</span>
-                                    </span>
-                                    <br>
-                                    <span class="second-quote">
-                                    Nadie muere por amor
+                                    Noviembre 2025
                                 </span>
                                 </p>
                             </div>
@@ -503,7 +507,7 @@
 
 
 
-    //Slider Caroussel
+    //Slider Caroussel //////////////////////////////////////////////////////////////////////////
 
     const prevs = document.getElementsByClassName('prev')
     const nexts = document.getElementsByClassName('next')
@@ -527,10 +531,10 @@
     }
     slider_activation()
 
-    //Photo Modal
+    //MODAL IMAGES ///////////////////////////////////////////////////////////////////
 
     // create references to the modal...
-    var modal = document.getElementById('myModal');
+    var modalImages = document.getElementById('modal-images');
     // to all images -- note I'm using a class!
     var images = document.querySelectorAll('.photos');
     // the image in the modal
@@ -543,18 +547,42 @@
         var img = images[i];
         // and attach our click listener for this image.
         img.onclick = function(evt) {
-            modal.style.display = "block";
+            modalImages.style.display = "block";
             modalImg.src = this.src;
             captionText.innerHTML = this.alt;
         }
     }
 
-    var span = document.getElementsByClassName("close")[0];
 
-    span.onclick = function() {
-        modal.style.display = "none";
+    // MODAL CONTACT /////////////////////////////////////////////////////////////////
+    // Get the modal
+    var modalContact = document.getElementById("contact-modal");
+
+    // Get the button that opens the modal
+    var btnContact = document.getElementById("contact-button");
+
+    // Get the <span> element that closes the modal
+    var spanContact = document.getElementsByClassName("close")[0];
+
+    // When the user clicks on the button, open the modal
+    btnContact.onclick = function() {
+        modalContact.style.display = "block";
     }
 
+    // When the user clicks on <span> (x), close the modal
+    spanContact.onclick = function() {
+        modalContact.style.display = "none";
+    }
+
+    // When the user clicks anywhere outside of the modal, close it
+    window.onclick = function(event) {
+        if (event.target === modalContact) {
+            modalContact.style.display = "none";
+        }
+        if (event.target === modalImages) {
+            modalImages.style.display = "none";
+        }
+    }
 
 
 </script>
