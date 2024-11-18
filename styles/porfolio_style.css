@@ -280,8 +280,9 @@ ul {
 }
 
 .container {
-    height: 200%;
+    height: 250%;
 }
+
 
 .game {
     display: flex;
