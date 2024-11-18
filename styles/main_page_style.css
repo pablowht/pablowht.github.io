@@ -266,6 +266,11 @@ section {
     border: 5px solid transparent;
     transition: 0.3s;
 }
+
+a.resume-button{
+    color: var(--periwinkle-accent);
+}
+
 .resume-button:hover {
     box-shadow: 15px 0 20px #9f9fee, -20px 0 20px #D7D7FF;
 }
@@ -507,6 +512,7 @@ footer {
     font-size: 20px;
     color: var(--blue-accent);
     bottom: 40px;
+    background-color: #AFE2F8;
 }
 
 .contact-icon, .portfolio-icon, .resume-icon {
@@ -580,7 +586,7 @@ footer {
     margin-bottom: 35px;
 }
 
-a:link, .link-blue{
+.link-blue{
     color: var(--blue-accent);
 }
 
