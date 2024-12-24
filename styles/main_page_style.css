@@ -69,24 +69,24 @@ h1.art-name, h2.real-name, p.persona-abilities {
 }
 
 h1.art-name {
-    font-size: 64px;
+    padding-top: 25px;
+    padding-bottom: 15px;
+    font-size: clamp(48px, 2vw, 68px);
     color: var(--dark-text);
 }
 h2.real-name {
-    font-size: 48px;
+    font-size: clamp(25px, 2vw, 48px);
     color: var(--periwinkle-accent);
 }
 p.persona-abilities {
-    font-size: 32px;
+    font-size: clamp(18px, 2vw, 32px);
     line-height: 40px;
 }
 
 .willow-icon {
     margin: 0;
-    width: 512px;
+    max-width: 512px;
 }
-
-
 
 header {
     display: flex;
@@ -127,6 +127,7 @@ div.page-head {
     flex-wrap: nowrap;
     justify-content: center;
     align-items: center;
+    padding-top: 20px;
 }
 
 .who-buttons{
@@ -152,9 +153,10 @@ div.page-head {
 }
 
 h1.page-title {
+    z-index: 100;
     font-style: normal;
     font-weight: 600;
-    font-size: 64px;
+    font-size: clamp(25px, 2vw, 64px);
     line-height: 69px;
     background: linear-gradient(180deg, #5050D7 18.75%, #42ABD8 81.25%);
     -webkit-background-clip: text;
@@ -188,10 +190,12 @@ ul {
 }
 
 .container {
-    width: 100%;
+    width: 100vw;
     height: 100vh;
     scroll-snap-type: y mandatory;
     overflow-y: auto;
+    overflow-x: hidden;
+    margin: auto;
 }
 
 section {
@@ -209,7 +213,7 @@ section {
 .personal-info {
     font-style: normal;
     font-weight: 400;
-    font-size: 28px;
+    font-size: clamp(15px, 2vw, 28px);
     line-height: 70px;
     color: var(--dark-text);
 
@@ -224,7 +228,6 @@ section {
 .blue-text-p {
     font-style: normal;
     font-weight: 600;
-    font-size: 28px;
     color: var(--blue-accent);
 }
 
@@ -283,10 +286,12 @@ a.resume-button{
 
 .social-icons img {
     width: 36px;
+    transition: ease-in-out 0.35s;
 }
 
 .social-icon:hover {
     box-shadow: 0 0 20px #D7D7FF;
+    scale: 1.25;
 }
 
 .skill {
@@ -298,7 +303,7 @@ a.resume-button{
 }
 
 .skill-data {
-    height: 75px;
+    height: 120%;
     margin-left: 20px;
 }
 
@@ -336,11 +341,12 @@ a.resume-button{
     column-count: 2;
     gap: 50px 80px;
     max-width: 1200px;
+    height: 80%;
     margin: 40px auto 0;
 }
 
 .skill-progress {
-    height: 20px;
+    height: 105%;
     background: linear-gradient(
             90deg,
             #0EDBE8 0%,
@@ -369,31 +375,31 @@ a.resume-button{
 }
 
 .p95 {
-    width: 356px;
+    width: 95%;
 }
 
 .p90 {
-    width: 338px;
+    width: 90%;
 }
 
 .p85 {
-    width: 319px;
+    width: 85%;
 }
 
 .p80 {
-    width: 300px;
+    width: 80%;
 }
 
 .p75 {
-    width: 282px;
+    width: 75%;
 }
 
 .p70 {
-    width: 263px;
+    width: 72%;
 }
 
 .p65 {
-    width: 244px;
+    width: 68%;
 }
 
 .endpage-background-decor {
@@ -406,7 +412,7 @@ a.resume-button{
     width: 100%;
     height: 620px;
     left: 0;
-    top: 404px;
+    bottom: 0;
 
     background: linear-gradient(180deg, rgba(175, 226, 248, 0) 0%, #AFE2F8 61.5%);
 }
@@ -423,24 +429,24 @@ a.resume-button{
 }
 
 .oliver {
-    top: 200px;
-    right: 135px;
+    top: 30%;
+    right: 5%;
 }
 
 .cuadro {
-    bottom: 500px;
-    left: 200px;
+    bottom: 70%;
+    left: 5%;
 }
 
 .vida {
-    left: 500px;
-    bottom: 200px;
+    left: 20%;
+    bottom: 30%;
 }
 
 .tablet {
     max-height: 300px;
-    right: 400px;
-    bottom: 500px;
+    right: 15%;
+    bottom: 75%;
 }
 
 .portfolio-visit-button {
@@ -463,6 +469,11 @@ a.resume-button{
             ) border-box;
     border: 5px solid transparent;
     transition: 0.3s;
+    z-index: 500;
+}
+
+.links-endpage {
+    z-index: 500;
 }
 
 .portfolio-visit-button:hover {
@@ -507,6 +518,7 @@ a:link{
 footer {
     position: relative;
     width: 100%;
+    height:100%;
     text-align: center;
     font-weight: 600;
     font-size: 20px;
@@ -605,4 +617,156 @@ footer {
 
 .contact-text-info:hover, .contact-text-info:focus{
     box-shadow: 15px 0 20px var(--blue-accent), -20px 0 20px #E6F8FF;
+}
+
+@media (max-width: 900px) {
+    h1.art-name{
+        line-height: 50px;
+        padding-left: 20px;
+        padding-right: 20px;
+        margin: 0;
+    }
+    h2.real-name{
+        line-height: 20px;
+    }
+    p.persona-abilities {
+        line-height: 28px;
+    }
+    .willow-icon {
+        max-width: 250px;
+    }
+    .nav-bar{
+        position: fixed;
+        top: auto;
+        right: auto;
+        bottom: 0;
+        height: 10%;
+        width: 100%;
+    }
+    .nav-bar ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    }
+    h1.page-title{
+        line-height: 20px;
+    }
+    .title-decor-line {
+        width: 20%;
+    }
+    .page-head{
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .personal-info {
+        display: flex;
+        flex-wrap: wrap;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        text-align: center;
+        line-height: 25px;
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .profile-pic {
+        width: 120px;
+        height: 120px;
+        border-radius: 100px;
+        margin: auto;
+    }
+
+    .resume-button {
+        width: 120px;
+        height: 35px;
+        font-size: 18px;
+    }
+
+    .who-buttons{
+        margin-top: 5px;
+        margin-bottom: 5px;
+        gap: 20px;
+    }
+
+    .social-icons {
+        gap: 20px;
+    }
+
+    .social-icons img {
+        width: 30px;
+    }
+
+    .skill {
+        width: 220px;
+        height: 40px;
+    }
+    .skill-bar {
+        width: 200px;
+        height: 15px;
+    }
+    .skill-icon {
+        width: 50px;
+    }
+    .skill-name, .skill-time {
+        font-size: 15px;
+    }
+
+    .skill-table {
+        height: 400px;
+        overflow-y: scroll;
+        overflow-x: hidden;
+        padding-bottom: 20px;
+    }
+
+    .porfolio-images{
+        max-width: 150px;
+        border-radius: 10px;
+    }
+
+    .oliver {
+        display: none;
+    }
+
+    .cuadro {
+        display: none;
+    }
+
+    .vida {
+        left: auto;
+        bottom: 20%;
+    }
+
+    .tablet {
+        max-height: 300px;
+        right: auto;
+        top: 5%;
+    }
+
+    .endpage-background-decor{
+        justify-content: center;
+        align-items: center;
+    }
+    .instagram-handle {
+        font-size: 18px;
+    }
+    .instagram-icon {
+        height: 30px;
+        width: 30px;
+    }
+
+    .portfolio-visit-button {
+        width: 200px;
+        height: 40px;
+        font-size: 20px;
+        line-height: 0;
+    }
+
+    footer {
+        display: none;
+    }
 }
