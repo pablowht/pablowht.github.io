@@ -31,6 +31,7 @@ body {
     overflow-y: scroll;
     scroll-snap-type: y mandatory;
     transition: 0.7s;
+    scrollbar-color: var(--periwinkle-accent) var(--periwinkle-dark);
 }
 
 button{
@@ -619,18 +620,66 @@ footer {
     box-shadow: 15px 0 20px var(--blue-accent), -20px 0 20px #E6F8FF;
 }
 
+@media (max-width: 1400px) {
+    .skill {
+        width: 250px;
+        height: 40px;
+    }
+    .skill-bar {
+        width: 220px;
+        height: 15px;
+    }
+    .skill-icon {
+        width: 50px;
+    }
+    .skill-name, .skill-time {
+        font-size: 15px;
+    }
+
+    .skill-table {
+        width: 80%;
+        height: 400px;
+        overflow-y: scroll;
+        overflow-x: hidden;
+        padding-bottom: 20px;
+        scrollbar-color: var(--blue-accent) #AFE2F8;
+    }
+
+    h1.page-title{
+        font-size: clamp(20px, 3vh, 40px);
+        line-height: 30px;
+        margin-bottom: 10px;
+    }
+
+    .porfolio-images{
+        max-width: 200px;
+        border-radius: 10px;
+    }
+
+    .portfolio-visit-button {
+        width: 200px;
+        height: 40px;
+        font-size: 20px;
+        line-height: 0;
+        margin-top: 10px;
+    }
+}
+
 @media (max-width: 900px) {
     h1.art-name{
         line-height: 50px;
         padding-left: 20px;
         padding-right: 20px;
+        padding-top: 0;
         margin: 0;
     }
     h2.real-name{
         line-height: 20px;
+        margin: 0;
     }
     p.persona-abilities {
         line-height: 28px;
+        margin: 15px 0 0;
     }
     .willow-icon {
         max-width: 250px;
@@ -650,15 +699,22 @@ footer {
         margin: 0;
         padding: 0;
     }
+    .nav-bar img {
+        width: 40px;
+    }
+
     h1.page-title{
         line-height: 20px;
+        margin-bottom: 10px;
     }
     .title-decor-line {
         width: 20%;
     }
-    .page-head{
+    div.page-head{
         padding-left: 20px;
         padding-right: 20px;
+        padding-top: 0;
+        margin-top: 0;
     }
 
     .personal-info {
@@ -669,7 +725,7 @@ footer {
         align-items: center;
         position: relative;
         text-align: center;
-        line-height: 25px;
+        line-height: 20px;
         padding-left: 20px;
         padding-right: 20px;
     }
@@ -679,6 +735,11 @@ footer {
         height: 120px;
         border-radius: 100px;
         margin: auto;
+    }
+
+    .contact-buttons {
+        gap: clamp(5px, 2vh, 15px);
+        margin-top: -10px;
     }
 
     .resume-button {
@@ -717,10 +778,12 @@ footer {
     }
 
     .skill-table {
+        width: 80%;
         height: 400px;
         overflow-y: scroll;
         overflow-x: hidden;
         padding-bottom: 20px;
+        scrollbar-color: var(--blue-accent) #AFE2F8;
     }
 
     .porfolio-images{
@@ -764,6 +827,19 @@ footer {
         height: 40px;
         font-size: 20px;
         line-height: 0;
+    }
+
+    body {
+        overflow-y: initial;
+        scroll-snap-type: none;
+    }
+
+    header {
+        height: 190px;
+    }
+
+    .slides {
+        margin: auto;
     }
 
     footer {
