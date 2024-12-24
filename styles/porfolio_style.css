@@ -501,6 +501,8 @@ ul {
 }
 
 .game-img {
+    margin-left: 10px;
+    margin-right: 10px;
     height: 140px;
     border-radius: 10px;
     transition: 0.3s;
@@ -716,6 +718,7 @@ ul {
     font-size: 40px;
     font-weight: bold;
     transition: ease-in-out 0.5s;
+    cursor: pointer;
 }
 
 
@@ -763,4 +766,120 @@ a:link, .link-blue{
 
 a:link{
     text-decoration: none!important;
+}
+
+@media (max-width: 900px) {
+    .nav-bar{
+        position: fixed;
+        top: auto;
+        right: auto;
+        bottom: 0;
+        height: 10%;
+        width: 100%;
+        background: linear-gradient(180deg, rgba(158, 213, 237, 0) 0%, var(--blue-light) 50%);
+    }
+    .nav-bar ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+    }
+    .nav-bar img {
+        width: 45px;
+    }
+    .modal-text {
+        margin: 50px 35px 35px;
+        line-height: 25px;
+        font-size: 20px;
+    }
+
+    .modal-info{
+        line-height: 20px;
+        font-size: 18px;
+        margin-bottom: 35px;
+    }
+    .contact-text-info {
+        padding-top: 5px;
+        padding-bottom: 5px;
+    }
+
+    .contact-modal-icons{
+        width: 15px;
+    }
+    .contact-modal-content {
+        width: 90%;
+        margin-top: 35%;
+    }
+
+    .category-buttons {
+        margin-top: 20px;
+        gap: 20px;
+    }
+    .decor-text-button{
+        font-size: 15px;
+    }
+
+    .game {
+        width: 90%;
+        height: 280px;
+        overflow: hidden;
+    }
+    .game-info {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        margin: 0;
+    }
+    .game-info-text {
+        margin-right: 0;
+    }
+    .game-lateral-info {
+        margin: auto;
+    }
+
+    .game-title{
+        font-size: 24px;
+        margin-top: -20px;
+    }
+
+    .game-icon{
+        height: 150px;
+    }
+
+    .game-description {
+        font-size: 18px;
+        text-align: center;
+        margin: 5px 10px 25px;
+    }
+
+    .game-description.active {
+        font-size: 18px;
+        text-align: center;
+        margin: 10px 10px 30px;
+    }
+
+    .game.active {
+        height: 1300px;
+        padding: 10px;
+    }
+    .game.active .game-lateral-info{
+        margin: 0 0 20px;
+    }
+    .game-images {
+        overflow-x: scroll;
+        overflow-y: hidden;
+        width: 95%;
+        border-radius: 30px;
+        justify-content: initial;
+        margin: 20px auto;
+    }
+    .game-caroussel.active {
+        width: 95%;
+        justify-content: initial;
+        align-items: initial;
+        margin: auto;
+    }
+    img.game-img{
+    }
 }
