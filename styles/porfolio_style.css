@@ -27,11 +27,10 @@
 body {
     position: relative;
     width: 100%;
-    height: 100vh;
     background: var(--blue-light) ;
     margin: 0;
     background-repeat: no-repeat;
-    overflow: hidden !important;
+    /*overflow: hidden !important;*/
 }
 
 .header-content {
@@ -274,20 +273,19 @@ ul {
 }
 
 .containers {
-    height: 100%;
+    height: max-content;
     margin-top: 50px;
     overflow-y: scroll;
 }
 
 .container {
-    height: 250%;
+    height: max-content;
 }
 
 
 .game {
     display: flex;
-    width: 1500px;
-    height: 200px;
+    width: 80%;
     background: radial-gradient(
             150% 150% at 50% 50%,
             var(--blue-light) 23.21%,
@@ -312,18 +310,17 @@ ul {
     position: relative;
     display: flex;
     width: 100%;
-    height: 100%;
     margin-left: 15px;
 }
 
 .game-info-text {
     width: 100%;
     margin-right: 50px;
-    margin-bottom: 20px;
 }
 
 .game.active {
-    height: 700px;
+    width: 90%;
+    height: max-content;
     background: radial-gradient(
             150% 150% at 50% 50%,
             rgba(188, 188, 251, 0.26) 23.21%,
@@ -457,7 +454,6 @@ ul {
 }
 
 .game-description {
-    max-height: 110px;
     font-style: normal;
     font-weight: 300;
     font-size: 24px;
@@ -509,18 +505,31 @@ ul {
 }
 .game-img:hover {
     scale: 2.0;
+    z-index: 50;
 }
 
 .container.c-books {
     display: none;
 }
 
+.container.c-art {
+    margin-bottom: 80px;
+}
+
 .container.c-books.active {
     width: 1510px;
     max-height: 800px;
     display: flex;
-    margin: auto;
     overflow-x: hidden;
+    margin: auto auto 20px;
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    font-weight: 600;
+    font-size: 20px;
+    color: var(--blue-accent);
 }
 
 .projects {
@@ -860,7 +869,6 @@ a:link{
     }
 
     .game.active {
-        height: 1300px;
         padding: 10px;
     }
     .game.active .game-lateral-info{
