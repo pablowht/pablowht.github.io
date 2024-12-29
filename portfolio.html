@@ -558,7 +558,8 @@
     }
 
     // When the user clicks anywhere outside of the modal, close it
-    window.onclick = function(event) {
+
+    function closeModal() {
         if (event.target === modalContact) {
             modalContact.style.display = "none";
         }
@@ -566,6 +567,9 @@
             modalImages.style.display = "none";
         }
     }
+
+    window.addEventListener("click", closeModal);
+    window.addEventListener("touchstart", closeModal);
 
 
 </script>

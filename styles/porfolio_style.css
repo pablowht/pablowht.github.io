@@ -511,10 +511,11 @@ footer {
     color: var(--blue-accent);
 }
 
+
 .projects {
-    height: 100%;
     display: flex;
     width: 500%;
+    height: 100%;
     transition: all 0.7s;
     gap: 10px;
 }
