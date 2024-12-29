@@ -226,10 +226,13 @@ ul {
 .art-photos {
     display: flex;
     flex-wrap: nowrap;
-    overflow: hidden;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    padding-bottom: 20px;
     margin-top: 15px;
     gap: 10px;
     scroll-behavior: smooth;
+    scrollbar-color: var(--periwinkle-accent) var(--periwinkle-dark);
 }
 
 .photos {
@@ -245,32 +248,6 @@ ul {
     position: relative;
 }
 
-.slider-control {
-    position: absolute;
-    height: 50px;
-    z-index: 2;
-    cursor: pointer;
-    top: 60%;
-    filter: invert(77%) sepia(99%) saturate(0%) hue-rotate(320deg) brightness(118%) contrast(100%);
-    transition: 0.3s;
-}
-
-.slider-control:hover {
-    opacity: 0.7;
-}
-
-.slider-control.next {
-    transform: scaleX(-1);
-    right: 200px;
-}
-
-.slider-control.prev {
-    left: 120px;
-}
-
-.slider-control.hide{
-    display: none;
-}
 
 .containers {
     height: max-content;
@@ -486,14 +463,16 @@ ul {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 1400px;
-    height: 170px;
+    width: 80%;
+    height: auto;
+    padding: 10px;
     background: rgba(80, 80, 215, 0.17);
     border-radius: 25px;
     margin-top: 15px;
     margin-bottom: 15px;
     flex-direction: row;
     gap: 10px;
+    flex-wrap: wrap;
 }
 
 .game-img {
@@ -505,7 +484,7 @@ ul {
 }
 .game-img:hover {
     scale: 2.0;
-    z-index: 50;
+    z-index: 10;
 }
 
 .container.c-books {
@@ -643,11 +622,10 @@ footer {
 
 .project-arrow {
     position: absolute;
-    top: 38%;
+    top: 50%;
     height: 50px;
     z-index: 2;
     cursor: pointer;
-    filter: invert(72%) sepia(82%) saturate(2353%) hue-rotate(167deg) brightness(90%) contrast(86%);
     transition: 0.3s;
 }
 
@@ -691,13 +669,13 @@ footer {
 }
 
 #img01 {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin: 10% auto;
+    margin: auto;
     border-radius: 20px;
     text-align: center;
     max-height: 65vh;
+    max-width: 80%;
+    height: auto;
+    width: auto;
     animation-name: animatetop;
     animation-duration: 0.75s;
 }
@@ -875,11 +853,8 @@ a:link{
         margin: 0 0 20px;
     }
     .game-images {
-        overflow-x: scroll;
-        overflow-y: hidden;
         width: 95%;
         border-radius: 30px;
-        justify-content: initial;
         margin: 20px auto;
     }
     .game-caroussel.active {
@@ -888,6 +863,23 @@ a:link{
         align-items: initial;
         margin: auto;
     }
-    img.game-img{
+    .art-carousel {
+        margin: 0 20px 20px;
+    }
+    .art-description {
+        text-align: center;
+        font-size: 15px;
+    }
+    .art-title {
+        text-align: center;
+        font-size: 20px;
+    }
+    .containers{
+        margin: 20px;
+    }
+}
+@media (max-width: 1400px) {
+    .art-description {
+        margin-right: 40px;
     }
 }
