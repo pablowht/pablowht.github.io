@@ -654,9 +654,12 @@ footer {
         display: flex;
         width: 85vw;
         height: 100%;
+        background: transparent;
     }
     .project:hover {
         width: 84vw;
+        background: transparent;
+        border:none;
     }
     .project-info {
         width: 70vw;
