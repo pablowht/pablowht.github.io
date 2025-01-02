@@ -496,11 +496,12 @@ ul {
 }
 
 .container.c-books.active {
-    width: 1510px;
+    width: 90%;
+    max-width: 1510px;
     max-height: 800px;
     display: flex;
     overflow-x: hidden;
-    margin: auto auto 20px;
+    margin: auto auto 80px;
 }
 
 footer {
@@ -511,11 +512,10 @@ footer {
     color: var(--blue-accent);
 }
 
-
 .projects {
     display: flex;
     width: 500%;
-    height: 100%;
+    height: auto;
     transition: all 0.7s;
     gap: 10px;
 }
@@ -561,6 +561,8 @@ footer {
     background-clip: padding-box, border-box, border-box;
     background-size: 200%;
 }
+
+
 
 @keyframes animateBorderProject {
     0% {background-position: 0}
@@ -636,15 +638,69 @@ footer {
 }
 
 .project-arrow.prev-proj {
-    left: 80px;
+    left: 2.5%;
 }
 
 .project-arrow.next-proj {
     transform: scaleX(-1);
-    right: 80px;
+    right: 2.5%;
 }
 
+@media (max-width: 1650px) {
+    .projects {
+        height: 100%;
+    }
+    .project {
+        display: flex;
+        width: 85vw;
+        height: 100%;
+    }
+    .project:hover {
+        width: 84vw;
+    }
+    .project-info {
+        width: 70vw;
+        flex-wrap: wrap;
+    }
+    .project-photo {
+        margin: 10px auto;
+        max-width: 90%;
+        width: auto;
+        height: auto;
+    }
+    .project-logo {
+        max-width: 70%;
+        width: auto;
+        height: auto;
+    }
+    .project-text {
+        width: 90%;
+        margin: 20px auto;
+        line-height: 22px;
+    }
+    .quote {
+        font-size: clamp(16px, 2vw, 26px);
+    }
+    .quote-marks {
+        font-size: clamp(25px, 2vw, 36px);
+    }
+    .quote-marks:nth-of-type(2) {
+        line-height: 50px;
+    }
 
+    .second-quote {
+        font-style: normal;
+        font-weight: 300;
+        font-size: clamp(15px, 2vw, 26px);
+        line-height: 20px;
+    }
+    .project-arrow {
+        height: 40px;
+    }
+    .container.c-books.active {
+        height: 100%;
+    }
+}
 
 .contact-icon, .willow-icon, .resume-icon {
     cursor: pointer;
@@ -884,3 +940,4 @@ a:link{
         margin-right: 40px;
     }
 }
+
