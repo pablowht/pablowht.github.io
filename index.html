@@ -13,6 +13,10 @@
         ================================================== -->
         <link rel="stylesheet" href="styles/main_page_style.css">
 
+        <!-- scripts
+        ================================================== -->
+        <script src="scripts/main.js" defer></script>
+
         <!-- font: Lexend
         ================================================== -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,288 +24,99 @@
         <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
     </head>
     <body class="main-page-color">
-        <nav class="nav-bar">
-            <ul>
-                <li><a href="./cv/CV.pdf" target="_blank"><img class="resume-icon main" src="assets/icons/resume.png" alt="Icon of a resume document" loading="lazy"></a></li>
-                <li><a href="./portfolio.html"><img class="portfolio-icon main" src="assets/icons/portfolio.png" alt="Icon of a museum" loading="lazy"></a></li>
-                <li><a><img class="contact-icon main" src="assets/icons/contact.png" alt="Icon of a flip-phone" id="contact-button" loading="lazy"></a></li>
-            </ul>
-        </nav>
-        <header>
-            <a href="./index.html">
-                <img class="willow-icon header" src="assets/icons/Logo PW - morado transparente.png" alt="willow icon header" loading="lazy">
-            </a>
-            <h1 class="name-header">Pablo Whitewood</h1>
-        </header>
-        <!-- Contact Modal -->
-        <div id="contact-modal" class="contact-modal">
-            <div class="contact-modal-content">
-                <span class="close">&times;</span>
-                <p class="modal-text">
-                    If you want to ask <strong>any question</strong> or need <strong>further information</strong>, don't hesitate to <strong>reach out</strong>!
-                    <br>
-                    <strong>Email me or write me on my socials, and I would be happy to help!</strong>
-                    <br>
-                </p>
-                <p class="modal-info">
-                    <span class="contact-text-info">
-                        <a href="mailto:pablo00305@gmail.com">
-                            <svg class="contact-modal-icons" aria-hidden="true" focusable="false" data-prefix="far" data-icon="paper-plane" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M16.1 260.2c-22.6 12.9-20.5 47.3 3.6 57.3L160 376V479.3c0 18.1 14.6 32.7 32.7 32.7c9.7 0 18.9-4.3 25.1-11.8l62-74.3 123.9 51.6c18.9 7.9 40.8-4.5 43.9-24.7l64-416c1.9-12.1-3.4-24.3-13.5-31.2s-23.3-7.5-34-1.4l-448 256zm52.1 25.5L409.7 90.6 190.1 336l1.2 1L68.2 285.7zM403.3 425.4L236.7 355.9 450.8 116.6 403.3 425.4z"></path></svg>
-                            pablo00305@gmail.com
-                        </a>
-                        </span>
-                    <br><br>
-                    <span class="contact-text-info">
-                        <svg class="contact-modal-icons" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#2596c7" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
-                        +34 644 615 008</span>
-                    <br><br>
-                    <span class="contact-text-info"><a class="link-blue" href="https://www.instagram.com/p.whitewood/">@p.whitewood</a></span>
-                </p>
-            </div>
-        </div>
+
+        <div id="background-color-container" class="secondary-pages-color hidden"></div>
+
         <div class="container">
-            <section class="main-page slides">
-                <a href="./">
-                    <img class="willow-icon main-icon" src="assets/icons/Logo PW - morado transparente.png" alt="willow icon" loading="lazy">
+
+            <section id="title-page" class="main-page slides">
+                <div class="main-page-content">
+                    <a class="anchor-img-container" href="#title-page">
+                        <img class="willow-icon main-icon" src="assets/icons/Logo PW - morado transparente.png" alt="willow icon" loading="lazy">
+                    </a>
+                    <div class="intro-info">
+                        <h1 class="l-regular art-name">Pablo Whitewood</h1>
+                        <p class="s-regular persona-abilities">
+                            Multi-disciplinary Creative<br>
+                            3D Artist<br>
+                            Full-Stack Developer<br>
+                        </p>
+                    </div>
+                </div>
+                <a class="anchor-img-container" href="#who-i-am">
+                    <img class="down-arrow" src="assets/icons/down-arrow.png" loading="lazy">
                 </a>
-                <div class="intro-info">
-                    <div><br></div>
-                    <h1 class="art-name">Pablo Whitewood</h1>
-                    <h2 class="real-name">Pablo García Núñez</h2>
-                    <p class="persona-abilities">
-                        UX/UI Designer & Programmer<br>
-                        3D Artist<br>
-                        Narrative & Game Design
-                    </p>
-                </div>
             </section>
-            <section class="who-i-am secondary-pages slides">
-                <div class="page-content">
-                    <div class="page-head">
-                        <div class="title-decor-line left"></div>
-                        <h1 class="page-title">WHO I AM</h1>
-                        <div class="title-decor-line right"></div>
-                    </div>
-                    <div class="personal-info">
-                        <img class="profile-pic" src="./assets/personal/profile-picture-2.jpg" alt="profile picture of Pablo" loading="lazy">
-                        <p>Last year student in <i class="blue-text-p">Video Games Design and Development</i>
-                            <br>
-                            With attention to <i class="blue-text-p">details</i>, <i class="blue-text-p">communication</i> and <i class="blue-text-p">teamwork</i>
-                            <br>
-                            I love <i class="blue-text-p">creating</i> and <i class="blue-text-p">learning</i>, focusing on being <i class="blue-text-p">proactive</i>
-                            <br>
-                            Pablo <i class="blue-text-p">García</i> in my normal life, <i class="blue-text-p">Whitewood</i> when I create</p>
-                    </div>
-                    <div class="contact-buttons">
-                        <div class="who-buttons">
-                            <a class="resume-button" href="./cv/CV.pdf" target="blank">RESUME</a>
-                            <a class="resume-button" href="./portfolio.html">ART</a>
+
+            <section id="who-i-am" class="who-i-am secondary-pages slides">
+                
+                <img class="mini-diorama-img" src="/assets/smaller images/Diorama.png" loading="eager">
+
+                <header class="header">
+                    <div class="header-container">
+                        <div class="name-container">
+                            <img class="gem-icon" src="assets/icons/gema_morada.png" alt="portfolio gem icon" loading="eager">
+                            <h1 class="name-header">Pablo Whitewood</h1>
                         </div>
-                        <div class="social-icons">
-                            <a href="mailto:pablo00305@gmail.com"><img class="social-icon" src="/assets/icons/email.png" alt="Email Icon" loading="lazy"></a>
-                            <a href="https://www.linkedin.com/in/pablo-whitewood/" target="_blank"><img class="social-icon" src="/assets/icons/linkedin.png" alt="Linkedin Icon" loading="lazy"></a>
-                            <a href="https://github.com/pablowht" target="_blank"><img class="social-icon" src="/assets/icons/github.png" alt="Github Icon" loading="lazy"></a>
-                            <a href="https://pablowht.itch.io/" target="_blank"><img class="social-icon" src="/assets/icons/itchio.png" alt="Itch.io Icon" loading="lazy"></a>
-                            <a href="https://www.instagram.com/p.whitewood/" target="_blank"><img class="social-icon" src="/assets/icons/instagram.png" alt="Instagram Icon" loading="lazy"></a>
+                        <div class="header-tabs-container">
+                            <a class="header-tab active" href="./index.html">
+                                about me
+                            </a>
+                            <a class="header-tab" href="./portfolio.html">
+                                the gallery
+                            </a>
                         </div>
                     </div>
-                </div>
-            </section>
-            <section class="skills secondary-pages slides">
-                <div class="page-content">
-                    <div class="page-head">
-                        <div class="title-decor-line left"></div>
-                        <h1 class="page-title">SKILL SET</h1>
-                        <div class="title-decor-line right"></div>
-                    </div>
-                    <div class="skill-table">
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/unity.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">Unity</h2>
-                                    <p class="skill-time inline">4 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p90 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/photoshop_illustrator.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">Adobe</h2>
-                                    <p class="skill-time inline">6 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p95 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/cs.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">C# / C / C++</h2>
-                                    <p class="skill-time inline">4 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p70 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/blender.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">Blender</h2>
-                                    <p class="skill-time inline">4 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p80 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/html_css_javascript.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">HTML / CSS / JavaScript</h2>
-                                    <p class="skill-time inline">5 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p85 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/3dsmax_substance.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">3DS Max & Substance</h2>
-                                    <p class="skill-time inline">3 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p65 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/github.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">GitHub</h2>
-                                    <p class="skill-time inline">3 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p75 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="skill">
-                            <img class="skill-icon" src="./assets/icons/figma.png" alt="" loading="lazy">
-                            <div class="skill-data">
-                                <div class="skill-titles">
-                                    <h2 class="skill-name inline">Figma</h2>
-                                    <p class="skill-time inline">3 years</p>
-                                </div>
-                                <div class="skill-bar">
-                                    <div class="skill-progress p65 inline"></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section class="endpage secondary-pages slides">
-                <div class="endpage-background-decor">
-                    <h1 class="page-title">VISIT MY PORTFOLIO</h1>
-                    <button class="portfolio-visit-button" onclick="location.href='./portfolio.html'" type="button">VIEW MORE</button>
-                    <img src="/assets/porfolio/Oliver's%20Room/Render%201.jpg" alt="Habitacion Oliver" class="porfolio-images oliver">
-                    <img src="/assets/porfolio/Le%20Bassin%20aux%20baigneuses/Render%203.png" alt="Le Bassin aux Baigneuses" class="porfolio-images cuadro">
-                    <img src="/assets/games/HQLNS/Life.gif" alt="Vida de Hasta que la noche nos separe" class="porfolio-images vida">
-                    <img src="/assets/games/DecorDilemma/Tablet.png" alt="Tablet Decor Dilemma" class="porfolio-images tablet">
-                    <div class="links-endpage">
-                        <a  class="instagram-endpage" href="https://www.instagram.com/p.whitewood/" target="_blank">
-                            <img class="instagram-icon" src="/assets/icons/instagram.png" alt="Instagram Icon" loading="lazy">
-                            <p class="instagram-handle">@p.whitewood</p>
+                    <div class="contact-links-container">
+                        <a class="contact-link" href="mailto:pablo00305@gmail.com" target="_blank">
+                            <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 52 52" xml:space="preserve">
+                              <path d="M24.9 30.1c.6.6 1.5.6 2.1 0l22.6-21c.4-.8.3-2.1-1.3-2.1l-44.7.1c-1.2 0-2.2 1.1-1.3 2.1z"/>
+                              <path d="M50 17.3c0-1-1.2-1.6-2-.9L30.3 32.7c-1.2 1.1-2.7 1.7-4.3 1.7s-3.1-.6-4.3-1.6L4.1 16.4c-.8-.7-2-.2-2 .9C2 17 2 40 2 40c0 2.2 1.8 4 4 4h40c2.2 0 4-1.8 4-4z"/>
+                            </svg>
+                            <span class="contact-link-text">email</span>
                         </a>
-                        <a  class="instagram-endpage"  href="https://pablowht.itch.io/" target="_blank">
-                            <img class="instagram-icon" src="/assets/icons/itchio.png" alt="Itch.io Icon" loading="lazy">
-                            <p class="instagram-handle">pablowht.itch.io</p>
+                        <a class="contact-link" href="https://www.linkedin.com/in/pablo-whitewood/" target="_blank">
+                            <svg class="btn-icon" width="800" height="800" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" data-name="Layer 1">
+                              <path d="M20.47 2H3.53a1.45 1.45 0 0 0-1.47 1.43v17.14A1.45 1.45 0 0 0 3.53 22h16.94a1.45 1.45 0 0 0 1.47-1.43V3.43A1.45 1.45 0 0 0 20.47 2M8.09 18.74h-3v-9h3ZM6.59 8.48a1.56 1.56 0 1 1 0-3.12 1.57 1.57 0 1 1 0 3.12m12.32 10.26h-3v-4.83c0-1.21-.43-2-1.52-2A1.65 1.65 0 0 0 12.85 13a2 2 0 0 0-.1.73v5h-3v-9h3V11a3 3 0 0 1 2.71-1.5c2 0 3.45 1.29 3.45 4.06Z"/>
+                            </svg>
+                            <span class="contact-link-text">linkedin</span>
+                        </a>
+                        <a class="contact-link" href="https://www.instagram.com/pablowhitewood/" target="_blank">
+                            <svg class="btn-icon" width="800" height="800" viewBox="0 0 15 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                              <path d="M7.5 5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5" fill="#000"/>
+                              <path fill-rule="evenodd" clip-rule="evenodd" d="M4.5 0A4.5 4.5 0 0 0 0 4.5v6A4.5 4.5 0 0 0 4.5 15h6a4.5 4.5 0 0 0 4.5-4.5v-6A4.5 4.5 0 0 0 10.5 0zM4 7.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 0 1-7 0M11 4h1V3h-1z"/>
+                            </svg>
+                            <span class="contact-link-text">instagram</span>
+                        </a>
+                        <a class="contact-link" href="./cv/CV.pdf" target="_blank">
+                            <svg class="btn-icon" viewBox="0 161 651.7 887.8" xmlns="http://www.w3.org/2000/svg">
+                              <g stroke-width="0"/>
+                              <g stroke-linecap="round" stroke-linejoin="round"/>
+                              <path d="M30 161c-16.5 0-30 13.5-30 30v827.8c0 16.5 13.5 30 30 30h591.7c16.5 0 30-13.5 30-30V343.7L469 161zm389.6 60v134.8c0 19.9 16.3 36.2 36.2 36.2h135.9v596.8H60V221z"/>
+                              <path d="M123.8 768.6h394.8v50H123.8zm0-124.6h394.8v50H123.8zm0-124.5h394.8v50H123.8z"/>
+                              <circle cx="194" cy="382.3" r="60"/>
+                            </svg>
+                            <span class="contact-link-text">resume</span>
                         </a>
                     </div>
+                </header>
+
+                <div id="who-i-am-content" class="page-content-container">
+                    <div class="tabstrip-container">
+                        <button id="tab-1" class="tab-button active" onclick="openTab(1)">
+                            <span class="tab-button-text">about me</span>
+                        </button>
+                        <button id="tab-2" class="tab-button" onclick="openTab(2)">
+                            <span class="tab-button-text">skills</span>
+                        </button>
+                    </div>
+
+                    <div id="tab-main-container" class="tab-container">
+                    </div>
                 </div>
             </section>
-            <footer>© Pablo Whitewood 2024 – All rights reserved</footer>
+            
+            <footer>© Pablo Whitewood 2026 – All rights reserved</footer>
         </div>
     </body>
 </html>
-
-<script>
-
-    document.addEventListener('DOMContentLoaded', function() {
-        const header = document.querySelector('header');
-        const sections = document.querySelectorAll('section');
-
-        const observerOptions = {
-            threshold: 0.5, // Cambia cuando el 50% de la sección es visible
-            rootMargin: "0px 0px -50% 0px"
-        };
-
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    // Cambia el color de fondo del body al color de fondo de la sección visible
-                    //document.body.style.backgroundColor = window.getComputedStyle(entry.target).backgroundColor;
-
-                    // Mostrar u ocultar el header dependiendo de la sección
-                    if (entry.target.classList.contains('main-page')) {
-                        header.style.opacity = '0';
-                        header.style.pointerEvents = 'none';
-                        document.body.classList.add("main-page-color")
-                        document.body.classList.remove("secondary-pages-color")
-                    } else {
-                        header.style.opacity = '1';
-                        header.style.pointerEvents = 'auto';
-                        document.body.classList.remove("main-page-color")
-                        document.body.classList.add("secondary-pages-color")
-                    }
-                }
-            });
-        }, observerOptions);
-
-        // Observa cada sección
-        sections.forEach(section => {
-            observer.observe(section);
-        });
-    });
-
-    // Get the modal
-    var modal = document.getElementById("contact-modal");
-
-    // Get the button that opens the modal
-    var btn = document.getElementById("contact-button");
-
-    // Get the <span> element that closes the modal
-    var span = document.getElementsByClassName("close")[0];
-
-    // When the user clicks on the button, open the modal
-    btn.onclick = function() {
-        modal.style.display = "block";
-    }
-
-    // When the user clicks on <span> (x), close the modal
-    span.onclick = function() {
-        modal.style.display = "none";
-    }
-
-    // When the user clicks anywhere outside of the modal, close it
-    window.onclick = function(event) {
-        if (event.target === modal) {
-            modal.style.display = "none";
-        }
-    }
-
-</script>

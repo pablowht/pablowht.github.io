@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+    <head>
+        <!-- page bases
+        ================================================== -->
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, intial-scale=1.0">
+        <link rel="icon" type="image/x-icon" href="/assets/favicon.ico">
+        <title>Pablo Whitewood - Gallery</title>
+
+
+        <script>
+            document.documentElement.classList.remove('no-js');
+            document.documentElement.classList.add('js');
+        </script>
+
+        <!-- styles
+        ================================================== -->
+        <link rel="stylesheet" href="styles/porfolio_style.css">
+
+
+        <!-- font: Lexend
+        ================================================== -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <nav class="nav-bar">
+            <ul>
+                <li><a href="./cv/CV.pdf" target="_blank"><img class="resume-icon main" src="assets/icons/resume.png" alt="Icon of a resume document" loading="lazy"></a></li>
+                <li><a href="./index.html"><img class="willow-icon main" src="assets/icons/willow.png" alt="Icon of a willow" loading="lazy"></a></li>
+                <li><a><img class="contact-icon main" src="assets/icons/contact.png" alt="Icon of a flip-phone" id="contact-button" loading="lazy"></a></li>
+            </ul>
+        </nav>
+        <!-- Contact Modal -->
+        <div id="contact-modal" class="contact-modal">
+            <div class="contact-modal-content">
+                <span class="close">&times;</span>
+                <p class="modal-text">
+                    If you want to ask <strong>any question</strong> or need <strong>further information</strong>, don't hesitate to <strong>reach out</strong>!
+                    <br>
+                    <strong>Email me or write me on my socials, and I would be happy to help!</strong>
+                    <br>
+                </p>
+                <p class="modal-info">
+                    <span class="contact-text-info">
+                        <a href="mailto:pablo00305@gmail.com">
+                            <svg class="contact-modal-icons" aria-hidden="true" focusable="false" data-prefix="far" data-icon="paper-plane" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M16.1 260.2c-22.6 12.9-20.5 47.3 3.6 57.3L160 376V479.3c0 18.1 14.6 32.7 32.7 32.7c9.7 0 18.9-4.3 25.1-11.8l62-74.3 123.9 51.6c18.9 7.9 40.8-4.5 43.9-24.7l64-416c1.9-12.1-3.4-24.3-13.5-31.2s-23.3-7.5-34-1.4l-448 256zm52.1 25.5L409.7 90.6 190.1 336l1.2 1L68.2 285.7zM403.3 425.4L236.7 355.9 450.8 116.6 403.3 425.4z"></path></svg>
+                            pablo00305@gmail.com
+                        </a>
+                        </span>
+                    <br><br>
+                    <span class="contact-text-info">
+                        <svg class="contact-modal-icons" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--!Font Awesome Free 6.6.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#2596c7" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg>
+                        +34 644 615 008</span>
+                    <br><br>
+                    <span class="contact-text-info"><a class="link-blue" href="https://www.instagram.com/p.whitewood/">@p.whitewood</a></span>
+                </p>
+            </div>
+        </div>
+        <!-- Images Modal -->
+        <div id="modal-images" class="modal-images">
+            <img class="modal-content-image" id="img01" alt="Imagen Modal" src="">
+            <div id="caption"></div>
+        </div>
+
+        <header>
+            <div class="header-content">
+                <a href="./portfolio.html">
+                    <img class="gallery-icon header" src="assets/icons/portfolio.png" alt="porfolio icon header" loading="lazy">
+                </a>
+                <h1 class="name-header">Pablo Whitewood</h1>
+                <div class="header-divider"></div>
+                <h2 class="gallery-header">THE GALLERY</h2>
+            </div>
+        </header>
+        <section class="page-content">
+            <div class="category-buttons">
+                <button class="g-cat-buttons" data-target="c-art"><span class="decor-text-button">Designs & Art</span></button>
+                <button class="g-cat-buttons active" data-target="c-games"><span class="decor-text-button active">Games</span></button>
+                <button class="g-cat-buttons" data-target="c-books"><span class="decor-text-button">Other Projects</span></button>
+            </div>
+        </section>
+        <section class="containers">
+            <div class="container c-art">
+                <div class="carousel">
+                    <div class="art-carousel">
+                        <h3 class="art-title first-title">Le Bassin aux baigneuses, Hubert Robert</h3>
+                        <p class="art-description">For this project I wanted to recreate the painting by Hubert Robert, so it could fit the setting of a fictitious video game about jumping through paintings in an art gallery<br>It has textures made in Substance and was done in 3Ds MAX</p>
+                        <div class="art-photos">
+                            <img class="photos" src="./assets/porfolio/Le%20Bassin%20aux%20baigneuses/Render%207.png" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Le%20Bassin%20aux%20baigneuses/Camara%202%20-%20Fondo.png" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Le%20Bassin%20aux%20baigneuses/Camara%201%20-%20Fondo.png" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Le%20Bassin%20aux%20baigneuses/Camara%2010%20-%20Fondo.png" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Le%20Bassin%20aux%20baigneuses/Camara%204-%20Fondo.png" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Le%20Bassin%20aux%20baigneuses/Libro%20en%20escenario%201.jpg" alt="" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel">
+                    <div class="art-carousel">
+                        <h3 class="art-title">Oliver's Room</h3>
+                        <p class="art-description">This project consists of several rooms with special objects that contrast with the rest of their surroundings. This is Oliver's room, the main character of my book "Nadie Muere Por Amor"<br>Made in Blender during hot summer nights</p>
+                        <div class="art-photos">
+                            <img class="photos" src="./assets/porfolio/Oliver's%20Room/Habitación%20Oliver.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Oliver's%20Room/Render%201.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Oliver's%20Room/Render%202.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Oliver's%20Room/Render%203.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/Oliver's%20Room/Render%204.jpg" alt="" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel">
+                    <div class="art-carousel">
+                        <h3 class="art-title">The Kitchen Downstairs</h3>
+                        <p class="art-description">This is one of the other rooms, the kitchen of the Witch. The lady who lives here adds a little magic to the sweets at her backery, the mothers in the neighbourhood loves them!<br>Made in Blender during winter nights</p>
+                        <div class="art-photos">
+                            <img class="photos" src="./assets/porfolio/The%20Kitchen%20Downstairs/Cocina%20Embrujada.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/The%20Kitchen%20Downstairs/Render%201.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/The%20Kitchen%20Downstairs/Render%202.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/The%20Kitchen%20Downstairs/Render%203.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/The%20Kitchen%20Downstairs/Render%204.jpg" alt="" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel">
+                    <div class="art-carousel">
+                        <h3 class="art-title">A Rainy Summer</h3>
+                        <p class="art-description">The apartment has some secrets: a mailbox full of letters from an anonymous person and someone inside trying to not blow it all up<br>Made in Blender during studying breaks</p>
+                        <div class="art-photos">
+                            <img class="photos" src="./assets/porfolio/A%20Rainy%20Summer/Render%20General.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/A%20Rainy%20Summer/Render%20Detalle%201.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/A%20Rainy%20Summer/Render%20Detalle%202.jpg" alt="" loading="lazy">
+                            <img class="photos" src="./assets/porfolio/A%20Rainy%20Summer/Render%20Clay.jpg" alt="" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container c-games active">
+                <div class="game">
+                    <div class="game-info">
+                        <div class="game-lateral-info">
+                            <img src="./assets/games/TheShopNextDoor/Logo_TSND.png" alt="Logo The Shop Next Door" class="game-icon" loading="lazy">
+                            <img src="./assets/games/TheShopNextDoor/Logo_Kioreco.png" alt="Logo Kioreco" class="kiore-icon" loading="lazy">
+                            <div class="game-divider"></div>
+                            <p class="game-jobs">
+                                UI Programmer & Designer<br>
+                                Gameplay Programmer<br>
+                                Game Design & Narrative
+                            </p>
+                        </div>
+                        <div class="game-info-text">
+                            <h3 class="game-title">The Shop Next Door<br></h3>
+                            <p class="game-description">
+                                Finding balance between work and life is hard, but for two sisters competing for their mother's love, is harder
+                                <br><br>
+                                <span class="game-extra-info">
+                                    <span>
+                                        For <strong>The Shop Next Door</strong> I brought to life and gave form to the <strong>main idea of the game</strong>,
+                                    where two sisters must compete and manage a part of their mother's store to win her inheritance.<br>
+                                    They must also achieve a balance with their personal lives, scheduling plans in their free afternoons.
+                                    Both personal <strong>life and success are important to their mother</strong>, because although she is tough, she wants the best for her daughters.
+                                    </span>
+                                    <br><span class="space-between-p"></span><br>
+                                    <span>
+                                        I worked doing all the <strong>UI</strong>, trying to give them a <strong>diegetic</strong> look and have them have character, bringing something <strong>fun and innovative</strong> to the genre.
+                                    I also helped with some of the <strong>cores mechanics</strong> such as all the life mechanics the game implements.
+                                    </span>
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="button-space">
+                        <a class="itchio-button" href="https://kioreco.itch.io/the-shop-next-door" target="_blank" >TRY IT</a>
+                    </div>
+                    <div class="game-caroussel">
+                        <div class="game-images">
+                            <img src="./assets/games/TheShopNextDoor/MenuInicio.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                            <img src="./assets/games/TheShopNextDoor/Ingame.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                            <img src="./assets/games/TheShopNextDoor/Calendario.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                            <img src="./assets/games/TheShopNextDoor/Tienda.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                            <img src="./assets/games/TheShopNextDoor/Duda.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                            <img src="./assets/games/TheShopNextDoor/FinalPartida.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                            <img src="./assets/games/TheShopNextDoor/Shop.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                            <img src="./assets/games/TheShopNextDoor/CutsceneFinal.png" alt="Imagen juego The Shop Next Door" class="game-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="game">
+                    <div class="game-info">
+                        <div class="game-lateral-info">
+                            <img src="./assets/games/HQLNS/Logo%20-%20Hasta%20Que%20La%20Noche%20Nos%20Separe.png" alt="Logo Hasta que la noche nos separe" class="game-icon" loading="lazy">
+                            <img src="./assets/games/HQLNS/Logo%20KioreBthek%20-%20Hasta%20que%20la%20noche%20nos%20separe.png" alt="Logo Kiore Bthek" class="kiore-icon" loading="lazy">
+                            <div class="game-divider"></div>
+                            <p class="game-jobs">
+                                UI Designer & Programmer<br>
+                                Narrative & Game Design<br>
+                                Gameplay Programmer
+                            </p>
+                        </div>
+                        <div class="game-info-text">
+                            <h3 class="game-title">Hasta que la noche nos separe<br></h3>
+                            <p class="game-description">
+                                Help Carmen protect her biggest treasure, her lover, even if it means that she has to unleash her vampire nature
+                                <br><br>
+                                <span class="game-extra-info">
+                                    <strong>Awarded at the Indie Spain Jam by PowerUp+</strong>, our team joined their incubator and were given the opportunity to showcase our games at the <strong>Indie Dev Day 2024.</strong><br>
+                                    The game is a <strong>dungeon crawler</strong> with a love story behind a vampire facade. It started as a small prototype for a one-week jam, and ended with mid-complex character behaviours,
+                                    new mechanics to fight vampires and drink from humans and a complete new look.<br>
+                                    <br>
+                                    I worked doing the <strong>pixel-art UIs</strong>, trying to convey the night-life aesthetic that the game required.
+                                    I also worked doing <strong>cutscenes</strong> and a <strong>dialogue system</strong> that enriched the narrative aspect we searched for, and helped with the <strong>core mechanics</strong>.
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="button-space">
+                        <a class="itchio-button" href="https://uapp.itch.io/hastaquelanochenossepare" target="_blank" >TRY IT</a>
+                    </div>
+                    <div class="game-caroussel">
+                        <div class="game-images">
+                            <img src="./assets/games/HQLNS/KillVampires.gif" alt="Imagen juego Hasta que la noche nos separe" class="game-img">
+                            <img src="./assets/games/HQLNS/cutscene.gif" alt="Imagen juego Hasta que la noche nos separe" class="game-img">
+                            <img src="./assets/games/HQLNS/ataudes.gif" alt="Imagen juego Hasta que la noche nos separe" class="game-img">
+                            <img src="./assets/games/HQLNS/dialogos.gif" alt="Imagen juego Hasta que la noche nos separe" class="game-img">
+                            <img src="./assets/games/HQLNS/gameplay.gif" alt="Imagen juego Hasta que la noche nos separe" class="game-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="game">
+                    <div class="game-info">
+                        <div class="game-lateral-info">
+                            <img src="./assets/games/DecorDilemma/Logo_DecorDilemma.png" alt="Logo Decor Dilemma" class="game-icon" loading="lazy">
+                            <img src="./assets/games/DecorDilemma/Logo%20KioreBthek%20-%20DecorDilemma.png" alt="Logo Kiore Bthek" class="kiore-icon" loading="lazy">
+                            <div class="game-divider"></div>
+                            <p class="game-jobs">
+                                UI Programmer & Designer<br>
+                                Core Mechanics<br>
+                                3D Art
+                            </p>
+                        </div>
+                        <div class="game-info-text">
+                            <h3 class="game-title">Decor Dilemma<br></h3>
+                            <p class="game-description">
+                                VR Game where you run your own Interior Design Business, having the opportunity to assemble furniture that you will later use with your clients
+                                <br><br>
+                                <span class="game-extra-info">
+                                    This <strong>virtual reality game</strong> was my first attempt to try and go beyond normal UIs, wanting to leverage the potential this medium brings.
+                                    I studied different forms to implement the interactions needed, ending with a <strong>complex UI all content in a Tablet</strong> where the user can buy furniture,
+                                    go to the warehouse to assemble them and placed them in the clients rooms. This became <strong>the core of the game</strong>, residing most of its potential and functionalities under the UI system I implemented.
+                                    <br><br>
+                                    Along with it, I also collaborated building <strong>3D models</strong> that could fit the game theme, and creating a <strong>polished product for potential players</strong> to enjoy.
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="button-space">
+                        <a class="itchio-button" href="https://pablowht.itch.io/decor-dilemma" target="_blank" >TRY IT</a>
+                    </div>
+                    <div class="game-caroussel">
+                        <div class="game-images">
+                            <img src="./assets/games/DecorDilemma/Client%20Room.png" alt="Imagen juego Decor Dilemma" class="game-img">
+                            <img src="./assets/games/DecorDilemma/Tablet.png" alt="Imagen juego Decor Dilemma" class="game-img">
+                            <img src="./assets/games/DecorDilemma/Scr1.png" alt="Imagen juego Decor Dilemma" class="game-img">
+                            <img src="./assets/games/DecorDilemma/Decor%20Dilemma.png" alt="Imagen juego Decor Dilemma" class="game-img">
+                            <img src="./assets/games/DecorDilemma/Scr2.png" alt="Imagen juego Decor Dilemma" class="game-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="game">
+                    <div class="game-info">
+                        <div class="game-lateral-info">
+                            <img src="./assets/games/SantoOficio/Logo_Santo_Oficio.png" alt="Logo Santo Oficio" class="game-icon" loading="lazy">
+                            <img src="./assets/games/SantoOficio/Logo%20KioreBthek%20-%20Santo%20Oficio.png" alt="Logo Kiore Bthek" class="kiore-icon" loading="lazy">
+                            <div class="game-divider"></div>
+                            <p class="game-jobs">
+                                UI Designer & Programmer<br>
+                                Assistant Programmer<br>
+                                3D Art
+                            </p>
+                        </div>
+                        <div class="game-info-text">
+                            <h3 class="game-title">Santo Oficio<br></h3>
+                            <p class="game-description">
+                                Rule as an inquisitor of the medieval times, and punish everyone to the stake if you believe them a heretic of The Great Word
+                                <br><br>
+                                <span class="game-extra-info">
+                                    In this <strong>low-poly</strong> game you play as an inquisitor with the task to look in a little village for a heretic by finding clues hidden in the world.
+                                    Even though you can lead everyone to the stake, the final outcome will vary. We planned this as an <strong>extendable prototype</strong>, where different endings could be achieved.
+                                    <br><br>
+                                    For the look and feel of the game we wanted to portray a retro look, with <strong>post-processing effects</strong> and centering the visuals to look like the player was watching through an old TV.
+                                    I worked on the <strong>visual aspect</strong> of the game, and also on the <strong>programming</strong> aspect of the game, where I learned to properly implement and apply different <strong>designs patterns</strong>
+                                    such as <strong>singleton, object pool, dirty flag, prototype</strong> and so on.
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="button-space">
+                        <a class="itchio-button" href="https://pablowht.itch.io/santo-oficio" target="_blank" >TRY IT</a>
+                    </div>
+                    <div class="game-caroussel">
+                        <div class="game-images">
+                            <img src="./assets/games/SantoOficio/Santo_Oficio_2.png" alt="Imagen juego Santo Oficio" class="game-img">
+                            <img src="./assets/games/SantoOficio/Santo_Oficio_1.png" alt="Imagen juego Santo Oficio" class="game-img">
+                            <img src="./assets/games/SantoOficio/Santo_Oficio_5.png" alt="Imagen juego Santo Oficio" class="game-img">
+                            <img src="./assets/games/SantoOficio/Santo_Oficio_3.png" alt="Imagen juego Santo Oficio" class="game-img">
+                            <img src="./assets/games/SantoOficio/Santo_Oficio_4.png" alt="Imagen juego Santo Oficio" class="game-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="game">
+                    <div class="game-info">
+                        <div class="game-lateral-info">
+                            <img src="./assets/games/RatonesALosFogones/Logo_RatonesFogones.png" alt="Logo Ratones a los Fogones" class="game-icon" loading="lazy">
+                            <img src="./assets/games/RatonesALosFogones/Logo%20KioreBthek%20-%20Ratones%20a%20los%20fogones.png" alt="Logo Kiore Bthek" class="kiore-icon" loading="lazy">
+                            <div class="game-divider"></div>
+                            <p class="game-jobs">
+                                UI Designer<br>
+                                Programmer<br>
+                                3D Art
+                            </p>
+                        </div>
+                        <div class="game-info-text">
+                            <h3 class="game-title">Ratones a los Fogones<br></h3>
+                            <p class="game-description">
+                                Play as a mouse and try to run away from the kitchen before your rival
+                                <br><br>
+                                <span class="game-extra-info">
+                                    <strong>Online 2-player game</strong> where you control a mouse that has to run away from the kitchen, avoiding obstacles and grabbing cheesy-power-ups.
+                                    <br><br>
+                                    With my team we worked with <strong>Phaser 3, JavaScript and Spring Boot</strong> to deliver a <strong>back-end server with API REST</strong> to manage users data,
+                                    and <strong>WebSockets</strong> for the real-time communication between both players. I was also the <strong>main designer of the UIs</strong> of the game.
+                                    <br><br>
+                                    Although we don't give support to the online server right now, a <strong>playable-local version</strong> is uploaded to itch.io.
+                                </span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="button-space">
+                        <a class="itchio-button" href="https://pablowht.itch.io/ratones-a-los-fogones" target="_blank" >TRY IT</a>
+                    </div>
+                    <div class="game-caroussel">
+                        <div class="game-images">
+                            <img src="./assets/games/RatonesALosFogones/general.png" alt="Imagen juego Ratones a los Fogones" class="game-img">
+                            <img src="./assets/games/RatonesALosFogones/tutorial.png" alt="Imagen juego Ratones a los Fogones" class="game-img">
+                            <img src="./assets/games/RatonesALosFogones/Personajes.png" alt="Imagen juego Ratones a los Fogones" class="game-img">
+                            <img src="./assets/games/RatonesALosFogones/Gameplay.png" alt="Imagen juego Ratones a los Fogones" class="game-img">
+                            <img src="./assets/games/RatonesALosFogones/Niveles.png" alt="Imagen juego Ratones a los Fogones" class="game-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="container c-books">
+                <div class="projects">
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/projects/kiorebthek/ImagenCorporativaKiore.png" alt="Marca KioreBthek" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/projects/kiorebthek/Logo%20KioreBthek.png" alt="Logo Kiore BThek" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        Estudio de videojuegos que formé junto con unas amigas con el que hemos desarrollado varios juegos.<br>
+                                        Desarrollé toda la imagen de marca y la página web que todavía está en proceso.
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    <a href="https://kiorebthek.itch.io/" target="_blank" class="project-link">LINKS</a>
+                                </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/projects/kioreco/ImagenCorporativaKioreco.png" alt="Marca Kioreco" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/projects/kioreco/Logo%20Kioreco.png" alt="Logo Nadie muere por amor" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        Estudio de videojuegos adyacente a Kiore BTHEK creado con un par de compañeros más para llevar a cabo The Shop Next Door.<br>
+                                        Desarrollé la imagen de marca, realicé toda la campaña de marketing e hice la página web
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    <a href="https://kioreco.github.io/" target="_blank" class="project-link">LINKS</a>
+                                </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <!--
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/books/Libro%20Mockup.png" alt="Libro La Sangre de los Dioses de Pablo Whitewood" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/books/Logo%20Titulo.png" alt="Logo La Sangre de los Dioses" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        El día que mató a su madre,
+                                        Kira cerró la puerta de casa de London, se puso los cascos
+                                        y empezó el camino de vuelta.
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    ¿Importa cumplir una venganza cuando no va a restaurar la putrefacción de un cadáver?
+                                </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    -->
+                    <!--
+                    <div class="project">
+                        <div class="project-info">
+                            <img src="./assets/books/Libro%20Mockup%20-%20NMPA.png" alt="Libro Nadie muere por amor de Pablo Whitewood" class="project-photo" loading="lazy">
+                            <div class="project-info-text">
+                                <img src="./assets/books/Logo%20Titulo%20-nmpa.png" alt="Logo Nadie muere por amor" class="project-logo">
+                                <p class="project-text">
+                                    <span class="quote">
+                                        <span class="quote-marks">“</span><br>
+                                        Oliver no volvió la semana siguiente.<br>
+                                        De hecho, intentó no acercarse a la iglesia y mantener una distancia de seguridad.
+                                        <br><span class="quote-marks">”</span>
+                                    </span>
+                                    <br>
+                                    <span class="second-quote">
+                                    Noviembre 2025
+                                </span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    -->
+                </div>
+                <div class="proj-controls">
+                    <img src="./assets/icons/left-arrow.svg" alt="flecha izquierda slider de fotos" class="project-arrow prev-proj" loading="lazy">
+                    <img src="./assets/icons/left-arrow.svg" alt="flecha derecha slider de fotos" class="project-arrow next-proj" loading="lazy">
+                </div>
+            </div>
+        </section>
+        <footer>© Pablo Whitewood 2024 – All rights reserved</footer>
+    </body>
+</html>
+
+<script>
+
+
+
+    document.addEventListener("DOMContentLoaded", () => {
+
+    });
+
+    //Change Tabs
+    const tabs = document.querySelectorAll(".g-cat-buttons")
+    const tabs_button_text = document.querySelectorAll(".decor-text-button")
+    const containers = document.querySelectorAll(".container")
+
+    tabs.forEach((tab, index) => {
+        tab.addEventListener("click", () => {
+            // Eliminar la clase 'active' de todos los tabs y containers
+            tabs.forEach((tab, i) => {
+                tabs_button_text[i].classList.remove("active")
+                tab.classList.remove("active")
+            })
+            containers.forEach(c => c.classList.remove("active"));
+
+            // Añadir la clase 'active' al tab clicado
+            tab.classList.add("active")
+            tabs_button_text[index].classList.add("active")
+
+            // Mostrar el contenedor correspondiente
+            const targetClass = tab.getAttribute("data-target")
+            document.querySelector(`.container.${targetClass}`).classList.add("active")
+        });
+    });
+
+    //Games Info Expanded
+
+    const games = document.querySelectorAll(".game")
+    const games_names = document.querySelectorAll(".game-title")
+    const games_info = document.querySelectorAll(".game-description")
+    const games_extra_info = document.querySelectorAll(".game-extra-info")
+    const games_kiore_logo = document.querySelectorAll(".kiore-icon")
+    const games_divider = document.querySelectorAll(".game-divider")
+    const games_jobs = document.querySelectorAll(".game-jobs")
+    const itchio_button = document.querySelectorAll(".itchio-button")
+    const games_caroussel = document.querySelectorAll(".game-caroussel")
+
+    games.forEach((game, index) => {
+        game.addEventListener("click", () => {
+            games.forEach((g, i) => {
+                g.classList.remove("active")
+                games_info[i].classList.remove("active")
+                games_extra_info[i].classList.remove("active")
+                games_names[i].classList.remove("active")
+                games_kiore_logo[i].classList.remove("active")
+                games_divider[i].classList.remove("active")
+                games_jobs[i].classList.remove("active")
+                itchio_button[i].classList.remove("active")
+                games_caroussel[i].classList.remove("active")
+            })
+
+
+            game.classList.add("active")
+            games_info[index].classList.add("active")
+            games_extra_info[index].classList.add("active")
+            games_names[index].classList.add("active")
+            games_kiore_logo[index].classList.add("active")
+            games_divider[index].classList.add("active")
+            games_jobs[index].classList.add("active")
+            itchio_button[index].classList.add("active")
+            games_caroussel[index].classList.add("active")
+
+        })
+    })
+
+    //Projects Caroussel
+    const p_prev = document.querySelector(".prev-proj")
+    const p_next = document.querySelector(".next-proj")
+    const projects = document.querySelector(".projects")
+    const project = document.getElementsByClassName("project")
+
+    let n_projects = project.length
+    let project_index = 0;
+
+    function setProjectIndex() {
+        projects.style.transform = "translate("+ project_index*(- 100/n_projects) +"%)"
+    }
+
+    p_next.addEventListener("click", function () {
+        project_index = (project_index < n_projects-1) ? project_index + 1 : 0;
+        setProjectIndex()
+    })
+
+    p_prev.addEventListener("click", function () {
+        project_index = (project_index > 0) ? project_index - 1 : n_projects-1;
+        setProjectIndex()
+    })
+
+
+    //MODAL IMAGES ///////////////////////////////////////////////////////////////////
+
+    // create references to the modal...
+    var modalImages = document.getElementById('modal-images');
+    // to all images -- note I'm using a class!
+    var images = document.querySelectorAll('.photos');
+    // the image in the modal
+    var modalImg = document.getElementById("img01");
+    // and the caption in the modal
+    var captionText = document.getElementById("caption");
+
+    // Go through all of the images with our custom class
+    for (var i = 0; i < images.length; i++) {
+        var img = images[i];
+        // and attach our click listener for this image.
+        img.onclick = function(evt) {
+            modalImages.style.display = "flex";
+            modalImg.src = this.src;
+            captionText.innerHTML = this.alt;
+        }
+    }
+
+    //SCROLL HORIZONTAL
+    const scrollContainers = document.querySelectorAll('.art-photos');
+    const scrollSpeed = window.innerWidth > 768 ? 5 : 1.5;
+
+    scrollContainers.forEach((scrollContainer) => {
+        scrollContainer.addEventListener('wheel', (event) => {
+            event.preventDefault();
+
+            scrollContainer.scrollLeft += event.deltaY * scrollSpeed;
+        });
+    });
+
+
+    // MODAL CONTACT /////////////////////////////////////////////////////////////////
+    // Get the modal
+    var modalContact = document.getElementById("contact-modal");
+
+    // Get the button that opens the modal
+    var btnContact = document.getElementById("contact-button");
+
+    // Get the <span> element that closes the modal
+    var spanContact = document.getElementsByClassName("close")[0];
+
+    // When the user clicks on the button, open the modal
+    btnContact.onclick = function() {
+        modalContact.style.display = "block";
+    }
+
+    // When the user clicks on <span> (x), close the modal
+    spanContact.onclick = function() {
+        modalContact.style.display = "none";
+    }
+
+    // When the user clicks anywhere outside of the modal, close it
+
+    function closeModal() {
+        if (event.target === modalContact) {
+            modalContact.style.display = "none";
+        }
+        if (event.target === modalImages) {
+            modalImages.style.display = "none";
+        }
+    }
+
+    window.addEventListener("click", closeModal);
+    window.addEventListener("touchstart", closeModal);
+
+
+</script>
