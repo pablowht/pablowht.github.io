@@ -42,13 +42,14 @@ function slideControl() {
     const backgroundColor = document.getElementById("background-color-container");
 
     const observerOptions = {
-        threshold: 0.5, // Cambia cuando el 50% de la sección es visible
-        rootMargin: "0px 0px -50% 0px"
+        root: null,
+        threshold: 0.1,
+        rootMargin: '0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
-            if (entry.isIntersecting) {
+            if (entry.isIntersecting && entry.intersectionRatio >= 0.1) {
                 // Cambia el color de fondo del body al color de fondo de la sección visible
                 //document.body.style.backgroundColor = window.getComputedStyle(entry.target).backgroundColor;
                 
@@ -182,12 +183,8 @@ function parallaxEffectForImage(imageId) {
     // ACTIVACIÓN MEDIANTE INTERACCIÓN DEL USUARIO -------
 
     const enableButton1 = document.getElementById('arrow-down-element');
-    const enableButton2 = document.getElementById('diorama-enabled-btn');
 
     if (enableButton1) {
         enableButton1.addEventListener('click', enableGyroscope);
-    }
-    else if (enableButton2) {
-        enableButton2.addEventListener('click', enableGyroscope);
     }
 }
