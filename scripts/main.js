@@ -43,13 +43,13 @@ function slideControl() {
 
     const observerOptions = {
         root: null,
-        threshold: 0.1,
+        threshold: 0.3,
         rootMargin: '0px'
     };
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
-            if (entry.isIntersecting && entry.intersectionRatio >= 0.1) {
+            if (entry.isIntersecting && entry.intersectionRatio >= 0.3) {
                 // Cambia el color de fondo del body al color de fondo de la sección visible
                 //document.body.style.backgroundColor = window.getComputedStyle(entry.target).backgroundColor;
                 
