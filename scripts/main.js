@@ -92,6 +92,9 @@ function parallaxEffectForImage(imageId) {
     const smoothing = 0.08;
 
     function animate() {
+        // Detener la animación si la imagen ya no existe
+        if (!parallaxImage.isConnected) return;
+
         currentX += (targetX - currentX) * smoothing;
         currentY += (targetY - currentY) * smoothing;
 
@@ -125,6 +128,8 @@ function parallaxEffectForImage(imageId) {
 
     // TELEPHONES - GYROSCOPE MOVEMENT -------------------------------
     function handleOrientation(event) {
+        if (event.beta === null || event.gamma === null) return;
+
         // beta  = inclinación delante/detrás
         // gamma = inclinación izquierda/derecha
         const maxRotation = 4;
@@ -140,34 +145,49 @@ function parallaxEffectForImage(imageId) {
     }
 
     async function enableGyroscope() {
-        if (
-            typeof DeviceOrientationEvent !== 'undefined' &&
-            typeof DeviceOrientationEvent.requestPermission === 'function'
-        ) {
-            try {
-                const permission =
-                    await DeviceOrientationEvent.requestPermission();
-
-                if (permission === 'granted') {
-                    window.addEventListener(
-                        'deviceorientation',
-                        handleOrientation
-                    );
-                }
-            } catch (error) {
-                console.log('Gyroscope permission denied.');
+        try {
+            // Comprobar si el navegador dispone de la API
+            if (typeof DeviceOrientationEvent === 'undefined') {
+                console.warn('DeviceOrientation no está disponible.');
+                return;
             }
-        } else {
+
+            // Safari iOS necesita autorización explícita
+            if (typeof DeviceOrientationEvent.requestPermission === 'function') {
+
+                const permission = await DeviceOrientationEvent.requestPermission();
+
+                if (permission !== 'granted') {
+                    console.warn('Permiso del giroscopio denegado.');
+                    return;
+                }
+
+            }
+
+            // Activar el sensor
             window.addEventListener(
                 'deviceorientation',
                 handleOrientation
             );
+
+            console.log('Giroscopio activado correctamente.');
+
+        } catch (error) {
+
+            console.error('Error al activar el giroscopio:', error);
+
         }
     }
 
-    if ('ontouchstart' in window) {
-        window.addEventListener('touchstart', enableGyroscope, {
-            once: true
-        });
+    // ACTIVACIÓN MEDIANTE INTERACCIÓN DEL USUARIO -------
+
+    const enableButton1 = document.getElementById('arrow-down-element');
+    const enableButton2 = document.getElementById('diorama-enabled-btn');
+
+    if (enableButton1) {
+        enableButton1.addEventListener('click', enableGyroscope);
+    }
+    else if (enableButton2) {
+        enableButton2.addEventListener('click', enableGyroscope);
     }
 }
