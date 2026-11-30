@@ -43,8 +43,8 @@ function slideControl() {
 
     const observerOptions = {
         root: null,
-        threshold: 0.5,
-        rootMargin: "0px 0px -50% 0px"
+        threshold: 0.7,
+        rootMargin: "0px"
     };
 
     const observer = new IntersectionObserver((entries) => {
@@ -182,9 +182,9 @@ function parallaxEffectForImage(imageId) {
 
     // ACTIVACIÓN MEDIANTE INTERACCIÓN DEL USUARIO -------
 
-    const enableButton1 = document.getElementById('arrow-down-element');
+    // const enableButton1 = document.getElementById('arrow-down-element');
 
-    if (enableButton1) {
-        enableButton1.addEventListener('click', enableGyroscope);
-    }
+    // if (enableButton1) {
+    //     enableButton1.addEventListener('click', enableGyroscope);
+    // }
 }

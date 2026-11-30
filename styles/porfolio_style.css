@@ -677,6 +677,23 @@ header {
 
 
 @media (max-width: 950px) {
+    .fixed-bar {
+        position: fixed;
+        left: 0;
+        width: 100%;
+        height: 12px;
+
+        &#top-bar {
+            background-color: #e1f5ff;
+            top: -7px;
+        }
+        &#bottom-bar {
+            background-color: #ffffff;
+            bottom: -8px;
+        }
+    }
+
+
     body {
         height: 100dvh;
     }
