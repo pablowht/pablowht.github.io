@@ -44,7 +44,7 @@ function slideControl() {
     const observerOptions = {
         root: null,
         threshold: 0.5,
-        rootMargin: '0px'
+        rootMargin: "0px 0px -50% 0px"
     };
 
     const observer = new IntersectionObserver((entries) => {
