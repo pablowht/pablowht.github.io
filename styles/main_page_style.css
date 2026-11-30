@@ -78,6 +78,7 @@ footer {
     align-items: center;
     font-size: clamp(14px, 2vw, 16px);
     color: var(--periwinkle-dark);
+    padding-bottom: calc(1em + env(safe-area-inset-bottom));
 }
 
 .secondary-pages-color {
