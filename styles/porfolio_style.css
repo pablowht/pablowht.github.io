@@ -20,11 +20,20 @@ button {
 /* BODY STYLES */
 
 body {  
+    background-color: #C5EDFF;
     background: linear-gradient(180deg, #C5EDFF -13.09%, #FFFFFF 9.53%);
     width: 100%;
     height: 100vh;
     margin: 0;
     overflow: hidden;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(14px, 2vw, 16px);
+    color: var(--blue-dark);
 }
 
 .loading-screen {
@@ -666,7 +675,10 @@ header {
 
 
 
-@media (max-width: 600px) {
+@media (max-width: 950px) {
+    body {
+        height: 100dvh;
+    }
 
     .mini-diorama-img {
         width: 80% !important;
@@ -711,6 +723,7 @@ header {
     }
 
     .tab-container {
+        padding-bottom: 40px;
         .render-container-item {
             flex-direction: column;
             max-height: unset;
